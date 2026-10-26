@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Componentes (solo desarrollo) — Municipalidad de Laborde</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-page="">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+
+  <main id="contenido" tabindex="-1">
+    <section class="section container stack">
+      <h1>Catálogo de componentes</h1>
+      <p>Página solo para desarrollo: sirve para revisar cada estado visual antes de usarlo en las páginas reales.</p>
+
+      <h2>Botones</h2>
+      <div class="cluster">
+        <button class="btn btn--primary">Ver trámites</button>
+        <button class="btn btn--accent">¿Qué hay hoy?</button>
+        <button class="btn btn--ghost">Cómo llegar</button>
+        <button class="btn btn--primary" disabled>Deshabilitado</button>
+        <button class="btn btn--primary" id="demo-busy">Probar carga</button>
+      </div>
+
+      <h2>Etiquetas de estado</h2>
+      <div class="cluster">
+        <span class="badge badge--online">Online</span>
+        <span class="badge badge--presencial">Presencial</span>
+        <span class="badge badge--soon">Próximamente</span>
+        <span class="badge badge--danger">Suspendido</span>
+      </div>
+
+      <h2>Filtros</h2>
+      <div class="chips" role="group" aria-label="Filtrar por categoría">
+        <button class="chip" aria-pressed="true">Todos</button>
+        <button class="chip" aria-pressed="false">Cultura</button>
+        <button class="chip" aria-pressed="false">Deportes</button>
+        <button class="chip" aria-pressed="false">Música</button>
+      </div>
+
+      <h2>Tarjetas</h2>
+      <div class="grid grid--3">
+        <article class="card"><span class="badge badge--online">Online</span><h3>Consulta de deuda</h3><p>Ingresá tu DNI y mirá tus tasas pendientes.</p><div class="card__actions"><button class="btn btn--primary btn--block" data-soon="Consulta de deuda">Consultar</button></div></article>
+        <a class="card" href="#"><h3>Tarjeta enlace</h3><p>Se eleva suavemente al pasar el cursor.</p></a>
+        <article class="card"><h3>Dato a cargar</h3><p>Farmacia: <mark class="todo">--!&gt; Cargar farmacia de turno &lt;--</mark></p></article>
+      </div>
+
+      <h2>Formulario con error</h2>
+      <div class="field" style="max-width:24rem">
+        <label for="dni">DNI</label>
+        <input id="dni" class="input" inputmode="numeric" aria-invalid="true" aria-describedby="dni-err">
+        <span class="error" id="dni-err">Ingresá 7 u 8 números, sin puntos.</span>
+      </div>
+
+      <h2>Alertas, vacío y carga</h2>
+      <div class="alert alert--warn"><span>Corte programado de agua el jueves de 9 a 13 h.</span></div>
+      <div class="alert alert--danger"><span>No pudimos cargar el clima. Probá de nuevo en unos minutos.</span></div>
+      <div class="empty"><h3>No encontramos resultados</h3><p style="margin-inline:auto">Probá con otra palabra o quitá los filtros.</p></div>
+      <div class="card" aria-busy="true"><div class="skeleton" style="height:1.5rem;width:60%"></div><div class="skeleton" style="height:1rem"></div><div class="skeleton" style="height:1rem;width:80%"></div></div>
+
+      <h2>Modal y aviso</h2>
+      <div class="cluster">
+        <button class="btn btn--ghost" id="demo-modal">Abrir modal</button>
+        <button class="btn btn--ghost" id="demo-toast">Mostrar aviso</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module">
+    import { toast, comingSoon, withBusy } from './js/core/ui.js';
+    document.getElementById('demo-toast').onclick = () => toast('Copiado al portapapeles');
+    document.getElementById('demo-modal').onclick = () => comingSoon('Turnos para licencia de conducir');
+    document.querySelectorAll('[data-soon]').forEach(b => b.onclick = () => comingSoon(b.dataset.soon));
+    document.getElementById('demo-busy').onclick = e => withBusy(e.currentTarget, () => new Promise(r => setTimeout(r, 1500)));
+    document.querySelectorAll('.chip').forEach(c => c.onclick = () => { document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === c)); });
+  </script>
+</body>
+</html>

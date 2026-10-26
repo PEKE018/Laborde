@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Municipalidad de Laborde — Todo Laborde, en un solo lugar</title>
+  <meta name="description" content="Información, trámites, actividades y servicios para todos los vecinos de Laborde, Córdoba.">
+  <meta property="og:title" content="Municipalidad de Laborde">
+  <meta property="og:description" content="Todo Laborde, en un solo lugar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body data-page="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- HERO: imagen de portada en assets/img/hero.jpg.jpeg -->
+    <section class="hero on-dark" aria-labelledby="hero-titulo">
+      <div class="container hero__inner">
+        <p class="hero__kicker">Municipalidad de Laborde</p>
+        <h1 id="hero-titulo">Todo Laborde, en un solo lugar.</h1>
+        <p class="hero__lead">Información, trámites, actividades y servicios para todos los vecinos.</p>
+        <div class="cluster">
+          <a class="btn btn--accent btn--lg" href="tramites.html">Ver trámites</a>
+          <a class="btn btn--lg hero__btn2" href="#hoy">¿Qué hay hoy?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOY EN LABORDE -->
+    <section class="section" id="hoy" aria-labelledby="hoy-titulo">
+      <div class="container">
+        <div class="section__head">
+          <h2 id="hoy-titulo">Hoy en Laborde</h2>
+          <p>Todo lo que necesitás saber para hoy. <span id="hoy-fecha" class="hoy-fecha"></span></p>
+        </div>
+        <div class="hoy-grid">
+          <article class="card clima" aria-labelledby="t-clima">
+            <h3 id="t-clima">Clima</h3>
+            <div id="hoy-clima" aria-live="polite"></div>
+          </article>
+          <article class="card" aria-labelledby="t-farm">
+            <h3 id="t-farm">Farmacia de turno</h3>
+            <div id="hoy-farmacia" aria-busy="true"><div class="skeleton" style="height:1.5rem"></div><div class="skeleton" style="height:4rem;margin-top:.75rem"></div></div>
+          </article>
+          <article class="card" aria-labelledby="t-hoy">
+            <h3 id="t-hoy">Qué hay hoy</h3>
+            <div id="hoy-eventos" aria-busy="true"><div class="skeleton" style="height:4rem"></div></div>
+          </article>
+          <article class="card" aria-labelledby="t-avisos">
+            <h3 id="t-avisos">Información importante</h3>
+            <div id="hoy-avisos" aria-busy="true"><div class="skeleton" style="height:4rem"></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCESOS RÁPIDOS -->
+    <section class="section section--tint" aria-labelledby="acc-titulo">
+      <div class="container">
+        <div class="section__head"><h2 id="acc-titulo">¿Qué necesitás hacer?</h2></div>
+        <ul class="accesos">
+          <li><a class="acceso" href="tramites.html"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.75h7l4.25 4.3v12.2H7z"/><path d="M14 3.75v4.5h4.25M10 13h5M10 16.5h5"/></svg></span>Trámites</a></li>
+          <li><a class="acceso" href="#" data-soon="Sacar turnos"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M8 3.5v4M16 3.5v4M4 10h16M8 14h2M14 14h2M8 17h2"/></svg></span>Turnos</a></li>
+          <li><a class="acceso" href="#" data-soon="Pago de tasas"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 9h17M7.5 14h4"/></svg></span>Pago de tasas</a></li>
+          <li><a class="acceso" href="#" data-soon="Consulta de deuda"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2M8.5 10.8h4.6M10.8 8.5v4.6"/></svg></span>Consulta de deuda</a></li>
+          <li><a class="acceso" href="#hoy"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.75h6v3.1a3 3 0 0 1-6 0zM8 6.85H6.75a2 2 0 0 0 0 4H9M16 6.85h1.25a2 2 0 0 1 0 4H15M12 9.85v5M9 20.25h6M10 14.85h4l1.5 5.4h-7z"/></svg></span>Farmacias</a></li>
+          <li><a class="acceso" href="telefonos.html"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.1 4.2 9.7 7a1.5 1.5 0 0 1 .1 1.9l-1.2 1.6a14 14 0 0 0 4.9 4.9l1.6-1.2a1.5 1.5 0 0 1 1.9.1l2.8 2.6a1.5 1.5 0 0 1 .2 2 2.8 2.8 0 0 1-2.5 1.3A15.5 15.5 0 0 1 3.8 6.7a2.8 2.8 0 0 1 1.3-2.5 1.5 1.5 0 0 1 2 .1z"/></svg></span>Teléfonos útiles</a></li>
+          <li><a class="acceso" href="agenda.html"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5V5.2a1.7 1.7 0 0 1 2.4-1.55l11.8 5.4a1.7 1.7 0 0 1 0 3.1L6.4 17.6A1.7 1.7 0 0 1 4 16.05M8 6.5v10.2"/></svg></span>Agenda</a></li>
+          <li><a class="acceso" href="noticias.html"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h14v15H5zM8 8h8M8 11.5h8M8 15h5"/></svg></span>Noticias</a></li>
+          <li><a class="acceso" href="guia.html"><span class="acceso__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11zM2.5 20h19M9 20v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/></svg></span>Guía de Laborde</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- NOTICIAS -->
+    <section class="section" aria-labelledby="not-titulo">
+      <div class="container">
+        <div class="section__head"><h2 id="not-titulo">Novedades</h2><p>Lo último de la Municipalidad y la comunidad.</p></div>
+        <div class="news-grid" id="home-noticias" aria-busy="true"><div class="skeleton" style="height:14rem"></div></div>
+        <p style="margin-top:var(--s-5)"><a class="btn btn--ghost" href="noticias.html">Ver todas las novedades</a></p>
+      </div>
+    </section>
+
+    <!-- LABORDE TAMBIÉN SE VIVE (imagen opcional: assets/img/malambo.jpg) -->
+    <section class="vive on-dark" aria-labelledby="vive-titulo">
+      <div class="container vive__inner">
+        <h2 id="vive-titulo">Laborde también se vive</h2>
+        <p>Cada año el pueblo se llena de música, danza y visitantes con el Festival Nacional del Malambo, “el más argentino de los festivales”. Además hay plazas, clubes, museo y mucha vida de barrio para descubrir.</p>
+        <div class="cluster">
+          <a class="btn btn--accent btn--lg" href="agenda.html?categoria=Cultura">Descubrí qué hacer en Laborde</a>
+          <a class="btn btn--lg hero__btn2" href="http://www.festivaldelmalambo.com.ar/" target="_blank" rel="noopener">Web del Festival<span class="sr-only"> (se abre en otra pestaña)</span></a>
+        </div>
+        <p class="vive__nota">Pronto compartiremos las fechas y los escenarios del próximo Festival.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

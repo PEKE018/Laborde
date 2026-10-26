@@ -1,0 +1,56 @@
+/* ==========================================================
+   TOKENS — única fuente de verdad de diseño.
+   Para cambiar la identidad, tocá solo este archivo.
+   ========================================================== */
+:root {
+  /* Color: violeta institucional + lavanda y acento cálido */
+  --c-primary: #6B3A91;
+  --c-primary-rgb: 107 58 145;
+  --c-primary-700: #482563;
+  --c-primary-100: #F0E7F7;
+  --c-accent: #AC55FA;
+  --c-accent-hover: #BD75FB;
+  --c-accent-rgb: 172 85 250;
+  --c-accent-100: #F4E9FF;
+  --c-accent-text: #542579;
+  --c-earth: #75456F;
+  --c-bg: #F8F6F9;
+  --c-surface: #FFFFFF;
+  --c-ink: #241D29;
+  --c-muted: #625969;
+  --c-line: #E5DDE9;
+  --c-ok: #1E7A4A;  --c-ok-bg: #DFF2E6;
+  --c-warn: #785000; --c-warn-bg: #FBF0D3;
+  --c-danger: #B3261E; --c-danger-bg: #FBE4E2;
+  --c-info: #1D5F8A; --c-info-bg: #E0EEF7;
+
+  /* Tipografía */
+  --f-display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+  --f-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-sm: 0.875rem;
+  --fs-base: 1.0625rem;
+  --fs-lg: 1.1875rem;
+  --fs-h3: clamp(1.2rem, 1.1rem + 0.5vw, 1.4rem);
+  --fs-h2: clamp(1.6rem, 1.3rem + 1.5vw, 2.3rem);
+  --fs-h1: clamp(2.1rem, 1.5rem + 3vw, 3.6rem);
+
+  /* Espaciado (escala de 4) */
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem;
+  --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem; --s-8: 4.5rem;
+
+  /* Forma */
+  --r-sm: .5rem; --r-md: .875rem; --r-lg: 1.25rem; --r-pill: 999px;
+  --shadow-1: 0 1px 2px rgb(23 33 28 / .06), 0 2px 8px rgb(23 33 28 / .04);
+  --shadow-2: 0 4px 12px rgb(23 33 28 / .08), 0 12px 32px rgb(23 33 28 / .08);
+
+  /* Layout */
+  --container: 72rem;
+  --header-h: 4rem;
+  --tap: 2.75rem;                 /* mínimo táctil 44px */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --t-fast: 140ms; --t-med: 260ms;
+}
+
+/* Control de tamaño de texto (accesibilidad) */
+html[data-text="lg"]  { font-size: 112.5%; }
+html[data-text="xl"]  { font-size: 125%; }

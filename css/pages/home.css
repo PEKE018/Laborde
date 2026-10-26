@@ -1,0 +1,90 @@
+/* ---------- Hero ---------- */
+.hero { color: #fff; background:
+    radial-gradient(ellipse at 82% 16%, rgb(var(--c-accent-rgb) / .12), transparent 31%),
+    linear-gradient(112deg, rgb(38 22 49 / .72), rgb(var(--c-primary-rgb) / .4)),
+    url("../../assets/img/hero.jpg.jpeg") center / cover no-repeat,
+    var(--c-primary); position: relative; overflow: hidden; border-bottom: 4px solid var(--c-accent); }
+.hero::after { /* horizonte de trigal: solo líneas, sin degradé */
+  content: ""; position: absolute; inset: auto 0 0 0; height: 18%;
+  background: linear-gradient(0deg, rgb(38 22 49 / .18), transparent), repeating-linear-gradient(100deg, transparent 0 14px, rgb(var(--c-accent-rgb) / .07) 14px 16px);
+  pointer-events: none; }
+.hero__inner { position: relative; z-index: 1; padding-block: clamp(4.5rem, 10vw, 8rem); }
+.hero__inner > * { max-width: 44rem; }
+.hero__kicker { display: flex; align-items: center; gap: var(--s-3); font-size: var(--fs-sm); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c-accent); margin-bottom: var(--s-3); }
+.hero__kicker::before { content: ""; width: 2.25rem; height: 3px; border-radius: 2px; background: var(--c-accent); flex: none; }
+.hero h1 { color: #fff; margin-bottom: var(--s-4); }
+.hero__lead { font-size: clamp(1.15rem, 1rem + .5vw, 1.35rem); max-width: 34rem; margin-bottom: var(--s-6); color: #F1EAF5; }
+.hero__btn2 { background: transparent; color: #fff; border-color: rgb(255 255 255 / .7); }
+.hero__btn2:hover { background: rgb(255 255 255 / .14); color: #fff; }
+@media (min-width: 64rem) { .hero__inner { min-height: 28rem; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; } }
+
+.section { padding-block: clamp(3.5rem, 7vw, 5.5rem); }
+.section__head { margin-bottom: var(--s-6); }
+.section__head h2 { position: relative; padding-bottom: var(--s-2); }
+.section__head h2::after { content: ""; display: block; width: 2.5rem; height: 3px; margin-top: var(--s-2); border-radius: var(--r-pill); background: var(--c-accent); }
+.section--tint { background: linear-gradient(135deg, #FAF7FC, var(--c-primary-100)); }
+
+/* ---------- Hoy en Laborde ---------- */
+.hoy-fecha { text-transform: capitalize; font-weight: 650; color: var(--c-primary); }
+.hoy-grid { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.hoy-grid .card { min-height: 13rem; }
+.hoy-grid .card:not(.clima) h3 { display: flex; align-items: center; gap: var(--s-2); }
+.hoy-grid .card:not(.clima) h3::before { content: ""; width: .45rem; height: 1.25rem; border-radius: var(--r-pill); background: var(--c-accent); }
+.clima { background: var(--c-primary); color: #fff; border-color: var(--c-primary); }
+.clima h3 { color: #fff; }
+.clima__now { display: flex; align-items: center; gap: var(--s-3); font: 800 3.25rem/1 var(--f-display); }
+.clima__txt { font-size: var(--fs-lg); font-weight: 600; }
+.clima__meta { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); margin: 0; }
+.clima__meta div { background: rgb(255 255 255 / .12); border-radius: var(--r-md); padding: var(--s-2) var(--s-3); }
+.clima__meta dt { font-size: var(--fs-sm); color: #E9DDF0; }
+.clima__meta dd { margin: 0; font-weight: 700; }
+.clima .badge--soon { margin-top: var(--s-2); }
+.hoy-lista, .avisos { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); }
+.hoy-lista li { display: flex; gap: var(--s-3); align-items: baseline; }
+.hoy-lista small { display: block; color: var(--c-muted); }
+.hoy-hora { font-family: var(--f-display); font-size: 1.15rem; color: var(--c-primary); min-width: 3.5rem; }
+.aviso { display: grid; padding: var(--s-2) var(--s-3); border-left: 4px solid var(--c-info); background: var(--c-info-bg); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.aviso--warn { border-color: var(--c-accent); background: var(--c-warn-bg); }
+.card > .empty { padding: var(--s-4); }
+
+/* ---------- Accesos rápidos ---------- */
+.accesos { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(2, 1fr); }
+.acceso { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s-3); min-height: 8.5rem; padding: var(--s-4) var(--s-3); text-align: center; text-decoration: none; color: var(--c-ink); font-weight: 650; background: var(--c-surface); border-radius: var(--r-lg); border: 1px solid rgb(var(--c-primary-rgb) / .12); box-shadow: 0 3px 12px rgb(23 33 28 / .035); transition: transform var(--t-med) var(--ease), border-color var(--t-fast), box-shadow var(--t-med), background var(--t-fast); }
+.acceso__icon { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 1rem; color: var(--c-primary); background: var(--c-primary-100); transition: background var(--t-fast), color var(--t-fast), transform var(--t-med) var(--ease); }
+.acceso__icon svg { width: 1.45rem; height: 1.45rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.acceso:hover { transform: translateY(-3px); border-color: var(--c-primary); box-shadow: var(--shadow-2); color: var(--c-ink); }
+.acceso:hover .acceso__icon { color: #fff; background: var(--c-primary); transform: scale(1.06); }
+.acceso:focus-visible { outline-offset: 4px; }
+@media (min-width: 40rem) { .accesos { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 64rem) { .accesos { grid-template-columns: repeat(5, 1fr); } }
+
+/* ---------- Noticias ---------- */
+.news-grid { display: grid; gap: var(--s-4); }
+.news-side { display: grid; gap: var(--s-4); }
+.news-main, .news-item { overflow: hidden; }
+.news-main { gap: var(--s-3); }
+.news-item { border-left: 3px solid var(--c-accent); }
+.news-main h3 { font-size: clamp(1.4rem, 1.1rem + 1.2vw, 1.9rem); }
+.news__meta { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; color: var(--c-muted); font-size: var(--fs-sm); }
+.ph { background: linear-gradient(135deg, var(--c-primary) 0 55%, var(--c-accent) 55% 100%); opacity: .9; }
+.news-item { justify-content: center; }
+@media (min-width: 56rem) { .news-grid { grid-template-columns: 1.4fr 1fr; } }
+
+/* ---------- Laborde también se vive ---------- */
+.vive { color: #fff; margin-top: var(--s-8); background:
+    linear-gradient(100deg, rgb(72 37 99 / .94), rgb(44 27 53 / .88)),
+    url("../../assets/img/malambo.jpg") center / cover no-repeat, var(--c-earth); }
+.vive__inner { padding-block: var(--s-8); }
+.vive__inner > * { max-width: 52rem; }
+.vive h2 { color: #fff; }
+.vive p { font-size: var(--fs-lg); color: #FBEDE6; }
+.vive__nota { font-size: var(--fs-sm) !important; margin-top: var(--s-4); }
+.site-footer { margin-top: 0; }
+
+.clima__now svg { width: 2.6rem; height: 2.6rem; color: var(--c-accent); fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.farmacia__datos { color: var(--c-muted); line-height: 1.9; }
+.inline-icon { display: inline-block; width: 1.05em; height: 1.05em; margin-right: .35em; vertical-align: -.16em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (prefers-reduced-motion: reduce) {
+  .acceso__icon { transition: none; }
+}

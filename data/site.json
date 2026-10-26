@@ -1,0 +1,32 @@
+{
+  "_nota": "Todo texto entre --!> y <-- es un marcador para que cargues el dato real.",
+  "nombre": "Municipalidad de Laborde",
+  "lema": "Todo Laborde, en un solo lugar.",
+  "contacto": {
+    "direccion": "--!> Cargar dirección del Palacio Municipal <--",
+    "telefono": "--!> Cargar teléfono <--",
+    "email": "--!> Cargar email institucional <--",
+    "horarios": "--!> Cargar horarios de atención <--"
+  },
+  "redes": [
+    { "nombre": "Facebook", "url": "https://www.facebook.com/munilaborde" },
+    { "nombre": "Instagram", "url": "https://www.instagram.com/munilaborde" }
+  ],
+  "emergencias": [
+    { "nombre": "Bomberos", "tel": "101" },
+    { "nombre": "Policía", "tel": "101" },
+    { "nombre": "Hospital", "tel": "107" }
+  ],
+  "nav": [
+    { "id": "inicio", "label": "Inicio", "href": "index.html" },
+    { "id": "tramites", "label": "Trámites", "href": "tramites.html" },
+    { "id": "hoy", "label": "Hoy en Laborde", "href": "hoy.html" },
+    { "id": "noticias", "label": "Noticias", "href": "noticias.html" },
+    { "id": "agenda", "label": "Agenda", "href": "agenda.html" },
+    { "id": "guia", "label": "Guía de Laborde", "href": "guia.html" },
+    { "id": "municipio", "label": "Municipio", "href": "municipio.html" }
+  ],
+  "footerLinks": [
+    { "label": "Teléfonos útiles", "href": "telefonos.html" }
+  ]
+}
