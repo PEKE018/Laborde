@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <link rel="manifest" href="site.webmanifest?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/municipalidad-app-icon-192.png?v=5">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/municipalidad-apple-touch-180.png?v=4">
+  <meta name="theme-color" content="#482563">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Agenda cultural, deportiva y comunitaria de Laborde.">
+  <title>Agenda — Municipalidad de Laborde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/modules/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages/agenda.css">
+</head>
+<body data-page="agenda">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a><div id="site-header"></div>
+  <main id="contenido" tabindex="-1">
+    <section class="section agenda-page" aria-labelledby="agenda-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="agenda-eyebrow">Cultura y comunidad</p>
+          <h1 id="agenda-title">Agenda de Laborde</h1>
+          <p>Actividades culturales, deportivas y comunitarias para los pr&oacute;ximos d?as.</p>
+        </header>
+        <div class="chips agenda-filters" role="group" aria-label="Filtrar actividades">
+          <button class="chip" type="button" data-filter="proximas" aria-pressed="true">Pr&oacute;ximas</button>
+          <button class="chip" type="button" data-filter="pasadas" aria-pressed="false">Pasadas</button>
+          <button class="chip" type="button" data-filter="todas" aria-pressed="false">Todas</button>
+        </div>
+        <div id="agenda-lista" class="agenda-list" aria-live="polite" aria-busy="true">
+          <div class="skeleton" style="height:7rem"></div>
+          <div class="skeleton" style="height:7rem"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div><script type="module" src="js/main.js"></script><script type="module" src="js/pages/agenda.js"></script>
+</body>
+</html>

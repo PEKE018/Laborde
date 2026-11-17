@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banco de medicamentos — Municipalidad de Laborde</title>
+  <meta name="description" content="Consultá qué medicamentos informó como disponibles el Hospital Municipal de Laborde.">
+  <link rel="manifest" href="site.webmanifest?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/municipalidad-app-icon-192.png?v=5">
+  <meta name="theme-color" content="#482563">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/modules/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/community.css">
+  <link rel="stylesheet" href="css/pages/medicamentos.css">
+</head>
+<body data-page="medicamentos">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+  <main id="contenido" class="container community medicamentos" tabindex="-1">
+    <header class="community__intro">
+      <p class="community__kicker">Hospital Municipal</p>
+      <h1>Banco de medicamentos</h1>
+      <p>Consultá qué medicamentos informó como disponibles el Hospital. La disponibilidad puede cambiar; el personal la confirmará al momento del retiro.</p>
+    </header>
+    <p id="medicamentos-actualizado" class="medicamentos__updated" role="status" aria-live="polite">Cargando disponibilidad…</p>
+    <section aria-labelledby="medicamentos-disponibles-title">
+      <div class="medicamentos__section-head"><h2 id="medicamentos-disponibles-title">Medicamentos disponibles</h2></div>
+      <div id="medicamentos-lista" class="community__grid" aria-busy="true">
+        <div class="skeleton" style="height:11rem"></div>
+        <div class="skeleton" style="height:11rem"></div>
+      </div>
+    </section>
+    <br>
+    <div class="alert alert--warn medicamentos__warning" role="note">
+      <p><strong>Receta médica obligatoria:</strong> para retirar cualquier medicamento es indispensable presentar una receta válida. El personal del Hospital verificará la receta y la disponibilidad al momento del retiro. Este sitio no permite reservar medicamentos.</p>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/medicamentos.js"></script>
+</body>
+</html>

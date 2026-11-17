@@ -1,0 +1,13 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule (^|/)\. - [F,L]
+    RewriteRule ^(?:cron|vendor|mariadb|docs)(?:/|$) - [F,L,NC]
+</IfModule>
+
+<IfModule mod_authz_core.c>
+    <FilesMatch "(?i)(^\.|\.sql$|^composer\.(json|lock)$)">
+        Require all denied
+    </FilesMatch>
+</IfModule>

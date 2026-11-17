@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consultá las farmacias de turno y sus fechas en Laborde, Córdoba.">
+  <link rel="manifest" href="site.webmanifest?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/municipalidad-app-icon-192.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/municipalidad-apple-touch-180.png?v=4">
+  <meta name="theme-color" content="#482563">
+  <title>Farmacias de turno — Municipalidad de Laborde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/modules/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/farmacias-turno.css">
+</head>
+<body data-page="hoy">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+  <main id="contenido" class="section farmacia-turno-page" tabindex="-1">
+    <div class="container">
+      <header class="section__head">
+        <p class="farmacia-turno__eyebrow">Servicio de farmacias</p>
+        <h1 id="farmacias-turno-title">Farmacias de turno</h1>
+        <p>Consultá las farmacias asignadas y las fechas de sus turnos. Cada turno comienza a las 8:00 y termina a las 8:00 del día siguiente.</p>
+      </header>
+      <div id="farmacias-turno-lista" class="farmacia-turno__list" aria-live="polite" aria-busy="true">
+        <div class="skeleton" style="height:9rem"></div>
+        <div class="skeleton" style="height:9rem"></div>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/farmacias-turno.js"></script>
+</body>
+</html>

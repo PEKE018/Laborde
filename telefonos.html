@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <link rel="manifest" href="site.webmanifest?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/municipalidad-app-icon-192.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/municipalidad-apple-touch-180.png?v=4">
+  <meta name="theme-color" content="#482563">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Teléfonos de las municipalidades, urgencias y servicios de Laborde.">
+  <title>Teléfonos útiles — Municipalidad de Laborde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/modules/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/telefonos.css">
+</head>
+<body data-page="telefonos">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+  <main id="contenido" class="phones-page" tabindex="-1">
+    <div class="container">
+      <header class="phones-head">
+        <p class="phones-head__eyebrow">Información municipal</p>
+        <h1>Teléfonos útiles</h1>
+        <p>Encontrá cómo comunicarte con los edificios municipales, los servicios y los números de urgencia.</p>
+        <label class="sr-only" for="phones-search">Buscar un teléfono o servicio</label>
+        <div class="phones-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2M8.5 10.8h4.6"/></svg>
+          <input class="input" id="phones-search" type="search" placeholder="Buscar área o servicio" autocomplete="off">
+        </div>
+        <p id="phones-result-count" class="phones-result-count" aria-live="polite"></p>
+      </header>
+      <div id="phones-directory" class="phones-directory" aria-busy="true">
+        <div class="skeleton" style="height:18rem"></div>
+      </div>
+      <p id="phones-empty" class="empty phones-empty" hidden>No encontramos coincidencias. Probá con otro nombre o número.</p>
+      <p class="phones-note">Si se trata de una emergencia, llamá directamente al número correspondiente.</p>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/telefonos.js"></script>
+</body>
+</html>

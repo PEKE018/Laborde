@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Noticias e información municipal de Laborde.">
+  <title>Noticias de Laborde — Municipalidad de Laborde</title>
+  <link rel="manifest" href="site.webmanifest?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/municipalidad-app-icon-192.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/municipalidad-apple-touch-180.png?v=4">
+  <meta name="theme-color" content="#482563">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/modules/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/news.css">
+</head>
+<body data-page="noticias">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+  <main id="contenido" class="container news-portal" tabindex="-1">
+    <header class="news-portal__head">
+      <p class="eyebrow">Municipalidad de Laborde · Córdoba</p>
+      <h1 id="news-page-title">Noticias de Laborde</h1>
+      <p id="news-page-description">Información y novedades de la Municipalidad de Laborde.</p>
+    </header>
+    <section id="news-archive" aria-labelledby="news-archive-title">
+      <div class="news-archive__head"><h2 id="news-archive-title">Archivo de noticias</h2><p id="news-count" aria-live="polite"></p></div>
+      <div id="news-list" class="news-archive-grid" aria-live="polite" aria-busy="true"><div class="skeleton" style="height:18rem"></div></div>
+    </section>
+    <article id="news-article" class="news-article" aria-live="polite" hidden></article>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/noticias.js"></script>
+</body>
+</html>

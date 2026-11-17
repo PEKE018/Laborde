@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <link rel="manifest" href="site.webmanifest?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/municipalidad-app-icon-192.png?v=5">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/municipalidad-apple-touch-180.png?v=4">
+  <meta name="theme-color" content="#482563">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laborde — Municipalidad de Laborde</title>
+  <meta name="description" content="Recorré la historia de Laborde y conocé la organización municipal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/modules/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/community.css">
+</head>
+<body data-page="laborde">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+  <main id="contenido" class="container community laborde-page" tabindex="-1">
+    <section id="laborde" class="laborde-home" aria-labelledby="laborde-title">
+      <header class="community__intro">
+        <p class="community__kicker">Identidad e institución</p>
+        <h1 id="laborde-title">Laborde</h1>
+        <p>Conocé nuestra historia, el Gobierno municipal y sus áreas.</p>
+      </header>
+      <nav class="laborde-choices" aria-label="Información de Laborde">
+        <a class="laborde-choice" href="#historia" aria-controls="historia">
+          <svg class="laborde-choice__icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M7 10.5c6-2 12-1.2 17 2.2v26c-5-3.4-11-4.2-17-2.2zM41 10.5c-6-2-12-1.2-17 2.2v26c5-3.4 11-4.2 17-2.2zM24 13v26" />
+          </svg>
+          <span class="laborde-choice__title">Historia</span>
+          <span class="laborde-choice__description">Recorré la memoria y los acontecimientos de nuestra localidad.</span>
+          <span class="laborde-choice__action">Conocer la historia <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="laborde-choice" href="#gobierno" aria-controls="gobierno">
+          <svg class="laborde-choice__icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="m5 17 19-10 19 10zM9 39h30M7 43h34M12 19v18M20 19v18M28 19v18M36 19v18" />
+          </svg>
+          <span class="laborde-choice__title">Gobierno</span>
+          <span class="laborde-choice__description">Conocé la organización y las autoridades municipales.</span>
+          <span class="laborde-choice__action">Ver Gobierno <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="laborde-choice" href="#areas" aria-controls="areas">
+          <svg class="laborde-choice__icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M8 9h12v12H8zM28 9h12v12H28zM8 29h12v12H8zM28 29h12v12H28z" />
+          </svg>
+          <span class="laborde-choice__title">Áreas municipales</span>
+          <span class="laborde-choice__description">Encontrá las áreas, sus responsabilidades y canales de atención.</span>
+          <span class="laborde-choice__action">Ver las áreas <span aria-hidden="true">→</span></span>
+        </a>
+      </nav>
+    </section>
+    <section id="historia" class="laborde-panel" aria-labelledby="historia-title" tabindex="-1" hidden>
+      <a class="laborde-back" href="#laborde">← Volver a Laborde</a>
+      <header class="history-intro">
+        <p class="community__kicker">Archivo histórico digital</p>
+        <h1 id="historia-title">La historia de Laborde</h1>
+        <p>Un recorrido en construcción para reunir documentos, imágenes y testimonios, reconocer sus fuentes y conservar la memoria de la comunidad.</p>
+      </header>
+      <p id="historia-demo-aviso" class="history-preview" hidden>Vista previa de diseño: estos ejemplos son ficticios y no representan hechos históricos de Laborde.</p>
+      <div id="historia-filtros" class="history-filters" role="group" aria-label="Filtrar acontecimientos por categoría"></div>
+      <p id="historia-estado" class="history-status" role="status" aria-live="polite"></p>
+      <ol id="historia-recorrido" class="history-timeline" aria-label="Recorrido cronológico" aria-live="polite" aria-busy="true">
+        <li class="history-loading"><div class="skeleton" style="height:12rem"></div></li>
+      </ol>
+    </section>
+    <section id="gobierno" class="laborde-panel" aria-labelledby="gobierno-title" tabindex="-1" hidden>
+      <a class="laborde-back" href="#laborde">← Volver a Laborde</a>
+      <div id="gobierno-inicio" class="government-view">
+        <header class="government-intro">
+          <p class="community__kicker">Instituciones municipales</p>
+          <h1 id="gobierno-title">Gobierno municipal</h1>
+          <p>Elegí una sección para conocer a la intendenta, los ejes de gobierno o el Concejo Deliberante.</p>
+        </header>
+        <nav class="government-menu" aria-label="Secciones de Gobierno">
+          <a class="government-menu__item card" href="#gobierno/intendenta">
+            <span class="government-eyebrow">Departamento Ejecutivo</span>
+            <strong>Intendenta</strong>
+            <span>Cristina Salvay y sus lineamientos de gestión.</span>
+            <span class="government-menu__action">Conocer a la intendenta <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="government-menu__item card" href="#gobierno/ejes">
+            <span class="government-eyebrow">Prioridades</span>
+            <strong>Ejes de gobierno</strong>
+            <span>Salud, educación, trabajo y vivienda.</span>
+            <span class="government-menu__action">Ver los ejes <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="government-menu__item card" href="#gobierno/concejo">
+            <span class="government-eyebrow">Poder Legislativo local</span>
+            <strong>Concejo Deliberante</strong>
+            <span>Integrantes y documentos municipales.</span>
+            <span class="government-menu__action">Ver el Concejo <span aria-hidden="true">→</span></span>
+          </a>
+        </nav>
+      </div>
+
+      <section id="gobierno-intendenta" class="government-view" aria-labelledby="mayor-title" hidden>
+        <a class="laborde-back" href="#gobierno">← Volver a Gobierno</a>
+        <header class="government-intro">
+          <p class="community__kicker">Departamento Ejecutivo</p>
+          <h1 id="mayor-title">Intendenta: Cristina Salvay</h1>
+          <p>Cristina Salvay fue elegida el 4 de junio de 2023. Entre sus lineamientos de gobierno se encuentran continuar con los proyectos ya planificados, brindando obras y servicios de calidad que contribuyan al bienestar de los vecinos.</p>
+        </header>
+        <figure class="government-mayor-photo card">
+          <img src="assets/img/cristi.jpg" alt="Cristina Salvay, intendenta de Laborde" loading="lazy">
+          <figcaption>Cristina Salvay, intendenta de Laborde.</figcaption>
+        </figure>
+
+        <section class="government-section" aria-labelledby="mayor-development-title">
+          <div class="government-section__head">
+            <h2 id="mayor-development-title">Obras, empleo y desarrollo local</h2>
+          </div>
+          <ul class="government-commitments">
+            <li>Planes de pavimentación y adoquinado de calles y accesos.</li>
+            <li>Seguir ampliando la red de cloacas.</li>
+            <li>Crear una playa destinada al estacionamiento exclusivo de camiones.</li>
+            <li>Gestionar planes para la construcción de viviendas, para que más labordenses puedan acceder a su casa propia.</li>
+            <li>Llevar las obras de cordón cuneta y gas al 100% de los vecinos.</li>
+            <li>Crear el Ente Promotor para impulsar y acompañar a las PyMEs e industrias locales.</li>
+            <li>Dar inicio al Área Comercial e Industrial.</li>
+            <li>Ofrecer beneficios fiscales a las empresas que generen nuevos empleos.</li>
+            <li>Asesorar y acompañar en la gestión de créditos y subsidios para microemprendedores.</li>
+            <li>Continuar con la formación para el empleo y los oficios.</li>
+          </ul>
+        </section>
+
+        <section class="government-section" aria-labelledby="mayor-social-title">
+          <div class="government-section__head"><h2 id="mayor-social-title">Desarrollo social</h2></div>
+          <ul class="government-commitments">
+            <li>Gestionar un Polo Administrativo con Apross, Anses, AFIP y otros organismos.</li>
+            <li>Continuar con las políticas destinadas a personas mayores, niños y mujeres.</li>
+            <li>Ejecutar el proyecto ya licitado del Centro Integral de Desarrollo Infantil en barrio La Salada.</li>
+          </ul>
+        </section>
+
+        <section class="government-section" aria-labelledby="mayor-culture-title">
+          <div class="government-section__head"><h2 id="mayor-culture-title">Cultura</h2></div>
+          <ul class="government-commitments">
+            <li>Seguir apoyando a las instituciones educativas, sociales y deportivas, y a los colectivos culturales.</li>
+            <li>Crear la Secretaría de Cultura.</li>
+            <li>Refuncionalizar el edificio municipal de calle Las Heras para convertirlo en el Centro Cultural Municipal.</li>
+            <li>Crear una Sala de Exposiciones en el predio del ferrocarril.</li>
+          </ul>
+        </section>
+
+        <section class="government-section" aria-labelledby="mayor-education-title">
+          <div class="government-section__head"><h2 id="mayor-education-title">Educación</h2></div>
+          <ul class="government-commitments">
+            <li>Gestionar nuevas carreras, potenciar los institutos de formación docente locales y el polo educativo Laborde.</li>
+            <li>Gestionar transporte colectivo para los viajes de las instituciones.</li>
+            <li>Gestionar mejoras en el transporte interurbano.</li>
+            <li>Dar continuidad a las políticas educativas: Equipo de Orientación Escolar, SUM Barrio Pucará y Universidad Popular Laborde.</li>
+            <li>Apoyar integralmente a la educación local.</li>
+          </ul>
+        </section>
+      </section>
+
+      <section id="gobierno-ejes" class="government-view" aria-labelledby="ejes-title" hidden>
+        <a class="laborde-back" href="#gobierno">← Volver a Gobierno</a>
+        <header class="government-intro">
+          <p class="community__kicker">Prioridades de gestión</p>
+          <h1 id="ejes-title">Ejes de gobierno</h1>
+          <p>Desde diciembre de 2011 asumimos el desafío de recuperar Laborde para los labordenses para consolidar el presente y proyectarnos orgullosos hacia el futuro.</p>
+        </header>
+        <figure class="government-logo government-logo--ejes">
+          <img class="government-logo__light" src="assets/img/LabordeClaro.png" alt="Logo de Laborde: figuras humanas de distintos colores junto al lema «Laborde, ¡la gente!»" loading="lazy">
+          <img class="government-logo__dark" src="assets/img/LabordeOscuro.png" alt="" aria-hidden="true" loading="lazy">
+        </figure>
+        <div class="government-grid">
+          <article class="government-card card">
+            <h3>Salud</h3>
+            <p>Desde el inicio de nuestra gestión el Hospital local ha ocupado un lugar de interés central, mejorando las instalaciones para una eficaz prestación del servicio de salud.</p>
+          </article>
+          <article class="government-card card">
+            <h3>Educación</h3>
+            <p>Para lograr que la mayor cantidad de personas accedan a la educación básica se crearon el Equipo Interdisciplinario y el Equipo de Orientación Escolar.</p>
+          </article>
+          <article class="government-card card">
+            <h3>Trabajo</h3>
+            <p>Con la finalidad de dar respuesta a la demanda laboral se creó la oficina de empleo, permitiendo el nexo entre la oferta y la demanda laboral de la localidad.</p>
+            <a class="text-link" href="tramites.html">Consultar áreas y trámites</a>
+          </article>
+          <article class="government-card card">
+            <h3>Vivienda</h3>
+            <p>La construcción de viviendas representa una prioridad para nuestra gestión y aunque resulta una problemática compleja de abordar jamás bajamos los brazos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gobierno-concejo" class="government-view" aria-labelledby="hcd-title" hidden>
+        <a class="laborde-back" href="#gobierno">← Volver a Gobierno</a>
+        <header class="government-intro">
+          <p class="community__kicker">Poder Legislativo local</p>
+          <h1 id="hcd-title">Honorable Concejo Deliberante</h1>
+          <p>El Concejo Deliberante debate y sanciona ordenanzas que organizan la vida de la localidad. Integración para el período 2023–2027.</p>
+        </header>
+        <section class="government-section" aria-labelledby="council-members-title">
+          <div class="government-section__head">
+            <h2 id="council-members-title">Integrantes</h2>
+          </div>
+          <ul class="council-list">
+            <li><strong>Marina Soledad Ruiz</strong><span>Presidenta del Concejo</span></li>
+            <li><strong>Alejandro Oscar Grosso</strong><span>Vicepresidente primero</span></li>
+            <li><strong>Enrique César Rocchetti</strong><span>Vicepresidente segundo</span></li>
+            <li><strong>Dora Del Valle Aguilar</strong><span>Presidenta del bloque UCR</span></li>
+            <li><strong>Elías Fernando Senestrari</strong><span>Concejal</span></li>
+            <li><strong>Leandro Adrián Barbero</strong><span>Concejal</span></li>
+            <li><strong>Ivana Evangelina Morales</strong><span>Presidenta del bloque Hacemos Unidos por Laborde</span></li>
+          </ul>
+        </section>
+
+        <section class="government-section government-documents-panel" aria-labelledby="budget-documents-title">
+          <div class="government-section__head">
+            <h2 id="budget-documents-title">Proyectos de presupuestos</h2>
+          </div>
+          <ul id="budget-documents-list" class="ordinance-list" aria-live="polite">
+            <li><p class="ordinance-pending">Cargando documentos…</p></li>
+          </ul>
+        </section>
+
+        <section class="government-section government-documents-panel" aria-labelledby="balances-title">
+          <div class="government-section__head">
+            <h2 id="balances-title">Balances</h2>
+          </div>
+          <ul id="balance-documents-list" class="ordinance-list" aria-live="polite">
+            <li><p class="ordinance-pending">Cargando documentos…</p></li>
+          </ul>
+        </section>
+
+        <section class="government-section government-documents-panel" aria-label="Ordenanzas municipales">
+          <details class="ordinance-archive">
+            <summary>Ordenanzas municipales</summary>
+            <div id="ordenanzas-anios" class="ordinance-years" aria-live="polite">
+              <p class="ordinance-pending" role="status">Cargando ordenanzas municipales…</p>
+            </div>
+          </details>
+        </section>
+      </section>
+    </section>
+    <section id="areas" class="laborde-panel" aria-labelledby="areas-title" tabindex="-1" hidden>
+      <a class="laborde-back" href="#laborde">← Volver a Laborde</a>
+      <div class="laborde-coming">
+        <p class="community__kicker">Próximamente</p>
+        <h1 id="areas-title">Áreas municipales</h1>
+        <p>Estamos preparando una guía clara de las áreas de gobierno, sus responsabilidades y los canales de atención correspondientes.</p>
+        <p class="laborde-coming__note">El contenido se publicará una vez que haya sido confirmado por el Municipio.</p>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/laborde.js"></script>
+</body>
+</html>
