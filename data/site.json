@@ -3,30 +3,2450 @@
   "nombre": "Municipalidad de Laborde",
   "lema": "Todo Laborde, en un solo lugar.",
   "contacto": {
-    "direccion": "--!> Cargar dirección del Palacio Municipal <--",
-    "telefono": "--!> Cargar teléfono <--",
+    "sedes": [
+      {
+        "nombre": "Edificio municipal Las Heras",
+        "direccion": "Las Heras 473",
+        "telefono": "(3537) 460130",
+        "tel": "+543537460130",
+        "email": "info@laborde.gob.ar",
+        "horarios": "7:00 a 13:30"
+      },
+      {
+        "nombre": "Edificio municipal Avellaneda",
+        "direccion": "Avellaneda 454",
+        "telefono": "(3537) 460102",
+        "tel": "+543537460102",
+        "email": "info@laborde.gob.ar",
+        "horarios": "7:00 a 13:30"
+      }
+    ],
+    "direccion": "",
+    "telefono": "",
     "email": "--!> Cargar email institucional <--",
     "horarios": "--!> Cargar horarios de atención <--"
   },
   "redes": [
-    { "nombre": "Facebook", "url": "https://www.facebook.com/munilaborde" },
-    { "nombre": "Instagram", "url": "https://www.instagram.com/munilaborde" }
+    {
+      "nombre": "Facebook",
+      "url": "https://www.facebook.com/munilaborde"
+    },
+    {
+      "nombre": "Instagram",
+      "url": "https://www.instagram.com/munilaborde"
+    }
   ],
   "emergencias": [
-    { "nombre": "Bomberos", "tel": "101" },
-    { "nombre": "Policía", "tel": "101" },
-    { "nombre": "Hospital", "tel": "107" }
+    {
+      "nombre": "Bomberos",
+      "tel": "101"
+    },
+    {
+      "nombre": "Policía",
+      "tel": "101"
+    },
+    {
+      "nombre": "Hospital",
+      "tel": "107"
+    }
   ],
   "nav": [
-    { "id": "inicio", "label": "Inicio", "href": "index.html" },
-    { "id": "tramites", "label": "Trámites", "href": "tramites.html" },
-    { "id": "hoy", "label": "Hoy en Laborde", "href": "hoy.html" },
-    { "id": "noticias", "label": "Noticias", "href": "noticias.html" },
-    { "id": "agenda", "label": "Agenda", "href": "agenda.html" },
-    { "id": "guia", "label": "Guía de Laborde", "href": "guia.html" },
-    { "id": "municipio", "label": "Municipio", "href": "municipio.html" }
+    {
+      "id": "inicio",
+      "label": "Inicio",
+      "href": "index.html"
+    },
+    {
+      "id": "hospital",
+      "label": "Hospital y áreas de salud",
+      "href": "hospital.html"
+    },
+    {
+      "id": "laborde",
+      "label": "Laborde",
+      "href": "historia.html"
+    }
   ],
   "footerLinks": [
-    { "label": "Teléfonos útiles", "href": "telefonos.html" }
+    {
+      "label": "Hoy en Laborde",
+      "href": "hoy.html"
+    },
+    {
+      "label": "Noticias",
+      "href": "noticias.html"
+    },
+    {
+      "label": "Agenda",
+      "href": "agenda.html"
+    },
+    {
+      "label": "Guía de Laborde",
+      "href": "guia.html"
+    },
+    {
+      "label": "Teléfonos útiles",
+      "href": "telefonos.html"
+    }
+  ],
+  "documentos": [
+    {
+      "id": "presupuesto-tarifaria-2026",
+      "type": "budget",
+      "year": 2026,
+      "number": "581-2025",
+      "title": "Ordenanza Tarifaria 2026",
+      "description": "Tarifas y valores municipales para el año 2026.",
+      "file": "assets/img/PDFs/Ordenanza_Tarifaria_2026.pdf"
+    },
+    {
+      "id": "presupuesto-general-2026",
+      "type": "budget",
+      "year": 2026,
+      "number": "582-2025",
+      "title": "Ordenanza General de Presupuesto 2026",
+      "description": "Presupuesto General municipal para el ejercicio 2026.",
+      "file": "assets/img/PDFs/Ordenanza_General_de_presupuesto_2026.pdf"
+    },
+    {
+      "id": "balance-2023",
+      "type": "balance",
+      "year": 2023,
+      "number": "",
+      "title": "Balance 2023",
+      "description": "Período 08/12/2023 al 29/12/2023.",
+      "file": "assets/img/PDFs/Balance2023.pdf"
+    },
+    {
+      "id": "balance-2024",
+      "type": "balance",
+      "year": 2024,
+      "number": "",
+      "title": "Balance 2024",
+      "description": "Período 30/11/2024 al 30/12/2024.",
+      "file": "assets/img/PDFs/Balance2024.pdf"
+    },
+    {
+      "id": "ordenanza-2017-331",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "331",
+      "title": "Acuerdo con EPEC",
+      "description": "",
+      "file": "assets/img/PDFs/2017/acuerdo-con-epec.pdf"
+    },
+    {
+      "id": "ordenanza-2017-335",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "335",
+      "title": "Apertura de cuenta",
+      "description": "",
+      "file": "assets/img/PDFs/2017/apertura-de-cuenta.pdf"
+    },
+    {
+      "id": "ordenanza-2017-327",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "327",
+      "title": "Aprobación de boleto compra-venta",
+      "description": "",
+      "file": "assets/img/PDFs/2017/aprobacion-de-boleto-compra-venta.pdf"
+    },
+    {
+      "id": "ordenanza-2017-344",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "344",
+      "title": "Incremento asistencia y puntualidad",
+      "description": "",
+      "file": "assets/img/PDFs/2017/AsistenciayPuntualidad.pdf"
+    },
+    {
+      "id": "ordenanza-2017-333",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "333",
+      "title": "Aumento a empleados de planta permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2017/aumento-a-empleados-de-planta-permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2017-320",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "320",
+      "title": "Aumento a empleados de planta permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2017/AumentosEmpleadosPlantaPermanente.pdf"
+    },
+    {
+      "id": "ordenanza-2017-332",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "332",
+      "title": "Calles y espacios públicos",
+      "description": "",
+      "file": "assets/img/PDFs/2017/calles-y-espacios-publicos.pdf"
+    },
+    {
+      "id": "ordenanza-2017-338",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "338",
+      "title": "Código de espectáculos públicos",
+      "description": "",
+      "file": "assets/img/PDFs/2017/codigo-de-espectaculos-publicos.pdf"
+    },
+    {
+      "id": "ordenanza-2017-318",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "318",
+      "title": "Compra de barredora",
+      "description": "",
+      "file": "assets/img/PDFs/2017/CompraDeBarredora.pdf"
+    },
+    {
+      "id": "ordenanza-2017-concesion-cementerio-olimpo",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "",
+      "title": "Concesion cementerio olimpo",
+      "description": "",
+      "file": "assets/img/PDFs/2017/concesion-cementerio-olimpo.pdf"
+    },
+    {
+      "id": "ordenanza-2017-concesion-cementerio-recreativo",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "",
+      "title": "Concesion cementerio recreativo",
+      "description": "",
+      "file": "assets/img/PDFs/2017/concesion-cementerio-recreativo.pdf"
+    },
+    {
+      "id": "ordenanza-2017-342",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "342",
+      "title": "Convenio con DNRPA",
+      "description": "",
+      "file": "assets/img/PDFs/2017/convenio-con-dnrpaa.pdf"
+    },
+    {
+      "id": "ordenanza-2017-convenio-con-empleados-trabajo-insalubre",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "",
+      "title": "Convenio con empleados trabajo insalubre",
+      "description": "",
+      "file": "assets/img/PDFs/2017/convenio-con-empleados-trabajo-insalubre.pdf"
+    },
+    {
+      "id": "ordenanza-2017-326",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "326",
+      "title": "Convenio con Secretaría de Transporte",
+      "description": "",
+      "file": "assets/img/PDFs/2017/convenio-con-secretaria-de-transporte.pdf"
+    },
+    {
+      "id": "ordenanza-2017-328",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "328",
+      "title": "Convenio con Vialidad",
+      "description": "",
+      "file": "assets/img/PDFs/2017/convenio-con-vialidad.pdf"
+    },
+    {
+      "id": "ordenanza-2017-322",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "322",
+      "title": "Convenio infr. establecimientos policiales",
+      "description": "",
+      "file": "assets/img/PDFs/2017/convenio-infr-establecimientos-policiales.pdf"
+    },
+    {
+      "id": "ordenanza-2017-323",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "323",
+      "title": "Declarar utilidad pública de obra",
+      "description": "",
+      "file": "assets/img/PDFs/2017/declarar-utilidad-publica-de-obra.pdf"
+    },
+    {
+      "id": "ordenanza-2017-334",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "334",
+      "title": "Denominación pasaje libertad",
+      "description": "",
+      "file": "assets/img/PDFs/2017/denominacion-pasaje-libertad.pdf"
+    },
+    {
+      "id": "ordenanza-2017-319",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "319",
+      "title": "Designación de Juez de Faltas",
+      "description": "",
+      "file": "assets/img/PDFs/2017/DesignacionDeJuezDeFalta.pdf"
+    },
+    {
+      "id": "ordenanza-2017-329",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "329",
+      "title": "Ejecución de obra cordón-cuneta",
+      "description": "",
+      "file": "assets/img/PDFs/2017/ejecucion-de-obra-cordon-cuneta.pdf"
+    },
+    {
+      "id": "ordenanza-2017-escrituracion-de-terreno",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "",
+      "title": "Escrituración de terreno",
+      "description": "",
+      "file": "assets/img/PDFs/2017/escrituracion-de-terreno.pdf"
+    },
+    {
+      "id": "ordenanza-2017-336",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "336",
+      "title": "FDU",
+      "description": "",
+      "file": "assets/img/PDFs/2017/fdu.pdf"
+    },
+    {
+      "id": "ordenanza-2017-325",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "325",
+      "title": "Fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2017/fondo-permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2017-321",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "321",
+      "title": "Incremento del concepto asistencia y puntualidad",
+      "description": "",
+      "file": "assets/img/PDFs/2017/incremento-asistencia-y-puntualidad.pdf"
+    },
+    {
+      "id": "ordenanza-2017-341",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "341",
+      "title": "Ley de cheques",
+      "description": "",
+      "file": "assets/img/PDFs/2017/ley-de-cheques.pdf"
+    },
+    {
+      "id": "ordenanza-2017-339",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "339",
+      "title": "Medidas de lotes",
+      "description": "",
+      "file": "assets/img/PDFs/2017/medidas-de-lotes.pdf"
+    },
+    {
+      "id": "ordenanza-2017-340",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "340",
+      "title": "Modificación antenas",
+      "description": "",
+      "file": "assets/img/PDFs/2017/modificacion-antenas.pdf"
+    },
+    {
+      "id": "ordenanza-2017-343",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "343",
+      "title": "Modificación en estatuto",
+      "description": "",
+      "file": "assets/img/PDFs/2017/modificacion-en-estatuto.pdf"
+    },
+    {
+      "id": "ordenanza-2017-324",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "324",
+      "title": "Participación en Comunidad Regional del Departamento Unión",
+      "description": "",
+      "file": "assets/img/PDFs/2017/participacion-en-comunidad-regional-del-departamento-union.pdf"
+    },
+    {
+      "id": "ordenanza-2017-337",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "337",
+      "title": "Rectificación de presupuesto",
+      "description": "",
+      "file": "assets/img/PDFs/2017/recificacion-de-presupuesto.pdf"
+    },
+    {
+      "id": "ordenanza-2017-330",
+      "type": "ordinance",
+      "year": 2017,
+      "number": "330",
+      "title": "Venta de barredora",
+      "description": "",
+      "file": "assets/img/PDFs/2017/venta-de-barredora.pdf"
+    },
+    {
+      "id": "ordenanza-2018-adhesion-ley-provincial-10562-acuerdo-federal-provincia",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Adhesión a la ley provincial n 10562 acuerdo federal provincia municipios de diálogo y concenso",
+      "description": "",
+      "file": "assets/img/PDFs/2018/adhesion-a-la-ley-provincial-n-10562-acuerdo-federal-provincia-municipios-de-dialogo-y-concenso.pdf"
+    },
+    {
+      "id": "ordenanza-2018-aprobacion-de-adquisicion-de-vehiculo-marca-iveco",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Aprobación de adquisición de vehículo marca iveco",
+      "description": "",
+      "file": "assets/img/PDFs/2018/aprobacion-de-adquisicion-de-vehiculo-marca-iveco.pdf"
+    },
+    {
+      "id": "ordenanza-2018-aprobacion-de-adquisicion-de-vehiculo-renault-kangoo",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Aprobación de adquisición de vehículo renault kangoo",
+      "description": "",
+      "file": "assets/img/PDFs/2018/aprobacion-de-adquisicion-de-vehiculo-renault-kangoo.pdf"
+    },
+    {
+      "id": "ordenanza-2018-aprobacion-de-aduisicion-de-vehiculo-volkswagen-saveiro",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Aprobación de aduisicion de vehículo volkswagen saveiro",
+      "description": "",
+      "file": "assets/img/PDFs/2018/aprobacion-de-aduisicion-de-vehiculo-volkswagen-saveiro.pdf"
+    },
+    {
+      "id": "ordenanza-2018-aprobacion-de-modificacion-de-radio-municipal",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Aprobación de modificación de radio municipal",
+      "description": "",
+      "file": "assets/img/PDFs/2018/aprobacion-de-modificacion-de-radio-municipal.pdf"
+    },
+    {
+      "id": "ordenanza-2018-aprobacion-de-proyecto-cordon-cuneta-fondo-de-desarrollo-urbano",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Aprobación de proyecto cordón cuneta fondo de desarrollo urbano",
+      "description": "",
+      "file": "assets/img/PDFs/2018/aprobacion-de-proyecto-cordon-cuneta-fondo-de-desarrollo-urbano.pdf"
+    },
+    {
+      "id": "ordenanza-2018-aprobacion-de-proyecto-cordon-cuneta-fondo-permanente",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Aprobación de proyecto cordón cuneta fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2018/aprobacion-de-proyecto-cordon-cuneta-fondo-permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2018-aprobacion-de-proyecto-ejecucion-canal-bajo-calzada-fonfo-permanente",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Aprobación de proyecto ejecución canal bajo calzada fonfo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2018/aprobacion-de-proyecto-ejecucion-canal-bajo-calzada-fonfo-permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2018-autorizacion-para-escriturar-a-favor-de-la-municipalidad",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Autorización para escriturar a favor de la municipalidad",
+      "description": "",
+      "file": "assets/img/PDFs/2018/autorizacion-para-escriturar-a-favor-de-la-municipalidad.pdf"
+    },
+    {
+      "id": "ordenanza-2018-autorizacion-para-escriturar-picciafuoco",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Autorización para escriturar picciafuoco",
+      "description": "",
+      "file": "assets/img/PDFs/2018/autorizacion-para-escriturar-picciafuoco.pdf"
+    },
+    {
+      "id": "ordenanza-2018-autorizacion-para-escriturar-terreno-pistone",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Autorización para escriturar terreno pistone",
+      "description": "",
+      "file": "assets/img/PDFs/2018/autorizacion-para-escriturar-terreno-pistone.pdf"
+    },
+    {
+      "id": "ordenanza-2018-autorizacion-para-inscribir-motovehiculo",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Autorización para inscribir motovehiculo",
+      "description": "",
+      "file": "assets/img/PDFs/2018/autorizacion-para-inscribir-motovehiculo.pdf"
+    },
+    {
+      "id": "ordenanza-2018-confirmacion-acuerdo-con-sindicato-de-emp-municipales-asistencia-y-puntualidad",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Confirmación acuerdo con sindicato de emp municipales asistencia y puntualidad",
+      "description": "",
+      "file": "assets/img/PDFs/2018/confirmacion-acuerdo-con-sindicato-de-emp-municipales-asistencia-y-puntualidad.pdf"
+    },
+    {
+      "id": "ordenanza-2018-confirmacion-de-acuerdo-con-sindicato-de-emp-municipales-incremento-7",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Confirmación de acuerdo con sindicato de emp municipales incremento 7",
+      "description": "",
+      "file": "assets/img/PDFs/2018/confirmacion-de-acuerdo-con-sindicato-de-emp-municipales-incremento-7.pdf"
+    },
+    {
+      "id": "ordenanza-2018-confirmacion-de-acuerdo-con-sindicato-de-empleados-municipales-incremento-6",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Confirmación de acuerdo con sindicato de empleados municipales incremento 6",
+      "description": "",
+      "file": "assets/img/PDFs/2018/confirmacion-de-acuerdo-con-sindicato-de-empleados-municipales-incremento-6.pdf"
+    },
+    {
+      "id": "ordenanza-2018-confirmacion-de-acuerdo-con-sindicato-de-empleados-municipales-incremento-de-6",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Confirmación de acuerdo con sindicato de empleados municipales incremento de 6",
+      "description": "",
+      "file": "assets/img/PDFs/2018/confirmacion-de-acuerdo-con-sindicato-de-empleados-municipales-incremento-de-6.pdf"
+    },
+    {
+      "id": "ordenanza-2018-confirmcion-acuerdo-con-sindicato-de-empleados-municipales-6",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Confirmcion acuerdo con sindicato de empleados municipales 6",
+      "description": "",
+      "file": "assets/img/PDFs/2018/confirmcion-acuerdo-con-sindicato-de-empleados-municipales-6.pdf"
+    },
+    {
+      "id": "ordenanza-2018-convalidacion-contrato-ministerio-educacion-programa-aurora",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Convalidacion de contrato con ministerio de educación de la prov de córdoba programa aurora",
+      "description": "",
+      "file": "assets/img/PDFs/2018/convalidacion-de-contrato-con-ministerio-de-educacion-de-la-prov-de-cordoba-programa-aurora.pdf"
+    },
+    {
+      "id": "ordenanza-2018-convenio-con-secretaria-de-transporte",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Convenio con secretaria de transporte",
+      "description": "",
+      "file": "assets/img/PDFs/2018/convenio-con-secretaria-de-transporte.pdf"
+    },
+    {
+      "id": "ordenanza-2018-designacion-beca-convenio-con-unvm",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Designación beca convenio con UNVM",
+      "description": "",
+      "file": "assets/img/PDFs/2018/designacion-beca-convenio-con-unvm.pdf"
+    },
+    {
+      "id": "ordenanza-2018-designacion-de-responsable-de-plataforma-ciudadano-digital",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Designación de responsable de plataforma ciudadano digital",
+      "description": "",
+      "file": "assets/img/PDFs/2018/designacion-de-responsable-de-plataforma-ciudadano-digital.pdf"
+    },
+    {
+      "id": "ordenanza-2018-disposicion-sobre-arbolado-publico",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Disposición sobre arbolado público",
+      "description": "",
+      "file": "assets/img/PDFs/2018/disposicion-sobre-arbolado-publico.pdf"
+    },
+    {
+      "id": "ordenanza-2018-modificacion-de-ordenanza-general-impositiva",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Modificación de ordenanza general impositiva",
+      "description": "",
+      "file": "assets/img/PDFs/2018/modificacion-de-ordenanza-general-impositiva.pdf"
+    },
+    {
+      "id": "ordenanza-2018-modificacion-de-ordenanza-n366-18",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Modificación de ordenanza n366 18",
+      "description": "",
+      "file": "assets/img/PDFs/2018/modificacion-de-ordenanza-n366-18.pdf"
+    },
+    {
+      "id": "ordenanza-2018-modificacion-de-ordenanza-no-350-17-nuevas-partidas",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Modificación de ordenanza no 350 17 nuevas partidas",
+      "description": "",
+      "file": "assets/img/PDFs/2018/modificacion-de-ordenanza-no-350-17-nuevas-partidas.pdf"
+    },
+    {
+      "id": "ordenanza-2018-presupuesto-general-2019",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Presupuesto general 2019",
+      "description": "",
+      "file": "assets/img/PDFs/2018/presupuesto-general-2019.pdf"
+    },
+    {
+      "id": "ordenanza-2018-regimen-simplificado-para-pequenos-contribuyentes",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Régimen simplificado para pequeños contribuyentes",
+      "description": "",
+      "file": "assets/img/PDFs/2018/regimen-simplificado-para-pequenos-contribuyentes.pdf"
+    },
+    {
+      "id": "ordenanza-2018-tarifaria-2019",
+      "type": "ordinance",
+      "year": 2018,
+      "number": "",
+      "title": "Tarifaria 2019",
+      "description": "",
+      "file": "assets/img/PDFs/2018/tarifaria-2019.pdf"
+    },
+    {
+      "id": "ordenanza-2019-381",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "381",
+      "title": "Designación de beneficiarios de beca en UNVM",
+      "description": "",
+      "file": "assets/img/PDFs/2019/381-19-designacion-de-beneficiarios-de-beca-en-unvm.pdf"
+    },
+    {
+      "id": "ordenanza-2019-382",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "382",
+      "title": "Confirmación de aumento a empleados de planta permanente 8",
+      "description": "",
+      "file": "assets/img/PDFs/2019/382-19-confrimacion-de-aumento-a-empleados-de-planta-permanente-8.pdf"
+    },
+    {
+      "id": "ordenanza-2019-383",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "383",
+      "title": "Ratificación de convenio con secretaria de transporte por BER",
+      "description": "",
+      "file": "assets/img/PDFs/2019/383-19-ratificacion-de-convenio-con-secretaria-de-transporte-por-ber.pdf"
+    },
+    {
+      "id": "ordenanza-2019-384",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "384",
+      "title": "Derogacion de ord 383 19",
+      "description": "",
+      "file": "assets/img/PDFs/2019/384-19-derogacion-de-ord-383-19.pdf"
+    },
+    {
+      "id": "ordenanza-2019-385",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "385",
+      "title": "Ratificación de convenio con secretaria de transporte BER",
+      "description": "",
+      "file": "assets/img/PDFs/2019/385-19-ratificacion-de-convenio-con-secretaria-de-transporte-ber.pdf"
+    },
+    {
+      "id": "ordenanza-2019-386",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "386",
+      "title": "Aprobación de plano de mensura y subdivisión carbonetti",
+      "description": "",
+      "file": "assets/img/PDFs/2019/386-19-aprobacion-de-plano-de-mensura-y-subdivision-carbonetti.pdf"
+    },
+    {
+      "id": "ordenanza-2019-387",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "387",
+      "title": "Incremento salarial a empleados municipales 6",
+      "description": "",
+      "file": "assets/img/PDFs/2019/387-19-incremento-salarial-a-empleados-municipales-6.pdf"
+    },
+    {
+      "id": "ordenanza-2019-388",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "388",
+      "title": "Modificación tarifaria art 32",
+      "description": "",
+      "file": "assets/img/PDFs/2019/388-19-modificacion-tarifaria-art-32.pdf"
+    },
+    {
+      "id": "ordenanza-2019-400",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "400",
+      "title": "Fonfo permanente obra de cordón cuneta",
+      "description": "",
+      "file": "assets/img/PDFs/2019/400-19-fonfo-permanente-obra-de-cordon-cuneta.pdf"
+    },
+    {
+      "id": "ordenanza-2019-401",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "401",
+      "title": "Ord aumento a empleados muncipales 6",
+      "description": "",
+      "file": "assets/img/PDFs/2019/401-19-ord-aumento-a-empleados-muncipales-6.pdf"
+    },
+    {
+      "id": "ordenanza-2019-402",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "402",
+      "title": "Modificación de ordenanza 400 19 pago de SAC",
+      "description": "",
+      "file": "assets/img/PDFs/2019/402-19-modificacion-de-ordenanza-400-19-pago-de-sac.pdf"
+    },
+    {
+      "id": "ordenanza-2019-403",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "403",
+      "title": "Ord programa de obra cordón cuneta fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2019/403-19-ord-programa-de-obra-cordon-cuneta-fondo-permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2019-404",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "404",
+      "title": "Aumento de salario basico a emplados de planta permanente agosto 4",
+      "description": "",
+      "file": "assets/img/PDFs/2019/404-19-aumento-de-salario-basico-a-emplados-de-planta-permanente-agosto-4.pdf"
+    },
+    {
+      "id": "ordenanza-2019-405",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "405",
+      "title": "Aumento de salario basico a empleados de planta permanente septiembre 4",
+      "description": "",
+      "file": "assets/img/PDFs/2019/405-19-aumento-de-salario-basico-a-empleados-de-planta-permanente-septiembre-4.pdf"
+    },
+    {
+      "id": "ordenanza-2019-406",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "406",
+      "title": "Modoficacion de monto por refrigerio a empleados de planta permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2019/406-19-modoficacion-de-monto-por-refrigerio-a-empleados-de-planta-permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2019-407",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "407",
+      "title": "Ord programa obra de cordón cuneta fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2019/407-19-ord-programa-obra-de-cordon-cuneta-fondo-permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2019-408",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "408",
+      "title": "Ord aumento a empleados muncipales 5",
+      "description": "",
+      "file": "assets/img/PDFs/2019/408-19-ord-aumento-a-empleados-muncipales-5.pdf"
+    },
+    {
+      "id": "ordenanza-2019-409",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "409",
+      "title": "Ord aumento a empleados muncipales 5",
+      "description": "",
+      "file": "assets/img/PDFs/2019/409-19-ord-aumento-a-empleados-muncipales-5.pdf"
+    },
+    {
+      "id": "ordenanza-2019-410",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "410",
+      "title": "Ord general de presupuesto 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2019/410-19-ord-general-de-presupuesto-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2019-411",
+      "type": "ordinance",
+      "year": 2019,
+      "number": "411",
+      "title": "Ord tarifaria 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2019/411-19-ord-tarifaria-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-412",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "412",
+      "title": "Designación de beneficiarios becas UNVM",
+      "description": "",
+      "file": "assets/img/PDFs/2020/412-2020-designacion-de-beneficiarios-becas-unvm.pdf"
+    },
+    {
+      "id": "ordenanza-2020-413",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "413",
+      "title": "Ratificación de decreto 30 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/413-2020-ratificacion-de-decreto-30-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-414",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "414",
+      "title": "Ratificación de decreto 34 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/414-2020-ratificacion-de-decreto-34-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-415",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "415",
+      "title": "Confirmación acuerdo con sindicato de empleados municipales conceptos de asistencia y puntualidad",
+      "description": "",
+      "file": "assets/img/PDFs/2020/415-2020-confirmacion-acuerdo-con-sindicato-de-empleados-municipales-conceptos-de-asistencia-y-puntualidad.pdf"
+    },
+    {
+      "id": "ordenanza-2020-416",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "416",
+      "title": "Confirmación de acuerdo con sindicato de empleados municipales 9",
+      "description": "",
+      "file": "assets/img/PDFs/2020/416-2020-confirmacion-de-acuerdo-con-sindicato-de-empleados-municipales-9.pdf"
+    },
+    {
+      "id": "ordenanza-2020-417",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "417",
+      "title": "Ratificación de convenio con secretaria de transporte BER",
+      "description": "",
+      "file": "assets/img/PDFs/2020/417-2020-ratificacion-de-convenio-con-secretaria-de-transporte-ber.pdf"
+    },
+    {
+      "id": "ordenanza-2020-418",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "418",
+      "title": "Ratificación de decreto 41 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/418-2020-ratificacion-de-decreto-41-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-419",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "419",
+      "title": "Ratificación de decreto 43 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/419-2020-ratificacion-de-decreto-43-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-420",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "420",
+      "title": "Ratificación de decreto 47 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/420-2020-ratificacion-de-decreto-47-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-421",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "421",
+      "title": "Ratificación de decreto 48 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/421-2020-ratificacion-de-decreto-48-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-422",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "422",
+      "title": "Autorización a escriturar 6 terrenos",
+      "description": "",
+      "file": "assets/img/PDFs/2020/422-2020-autorizacion-a-escriturar-6-terrenos.pdf"
+    },
+    {
+      "id": "ordenanza-2020-423",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "423",
+      "title": "Prestar acuerdo designación de juez administrativo de faltas",
+      "description": "",
+      "file": "assets/img/PDFs/2020/423-2020-prestar-acuerdo-designacion-de-juez-administrativo-de-faltas.pdf"
+    },
+    {
+      "id": "ordenanza-2020-424",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "424",
+      "title": "Adhesión a decreto 69 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/424-2020-adhesion-a-decreto-69-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-425",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "425",
+      "title": "Confirmación acuerdo con sindicato empleados municipales 8",
+      "description": "",
+      "file": "assets/img/PDFs/2020/425-2020-confirmacion-acuerdo-con-sindicato-empleados-municipales-8.pdf"
+    },
+    {
+      "id": "ordenanza-2020-426",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "426",
+      "title": "Eximición de tasas y contribuciones a inmuebles municipales",
+      "description": "",
+      "file": "assets/img/PDFs/2020/426-2020-eximision-de-tasas-y-contribuciones-a-inmuebles-municipales.pdf"
+    },
+    {
+      "id": "ordenanza-2020-427",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "427",
+      "title": "Autorización para compra directa chasis",
+      "description": "",
+      "file": "assets/img/PDFs/2020/427-2020-autorizacion-para-compra-directa-chasis.pdf"
+    },
+    {
+      "id": "ordenanza-2020-428",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "428",
+      "title": "Ratificación de decreto 81 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/428-2020-ratificacion-de-decreto-81-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-429",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "429",
+      "title": "Adhesión a decreto 85 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/429-2020-adhesion-a-decreto-85-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-430",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "430",
+      "title": "Adhesión a la ley provincial n10702 multas",
+      "description": "",
+      "file": "assets/img/PDFs/2020/430-2020-adhesion-a-la-ley-provincial-n10702-multas.pdf"
+    },
+    {
+      "id": "ordenanza-2020-431",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "431",
+      "title": "Ratificación de decreto 88 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/431-2020-ratificacion-de-decreto-88-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-432",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "432",
+      "title": "Confirmación de aumento a empleados municipales 5 desde julio",
+      "description": "",
+      "file": "assets/img/PDFs/2020/432-2020-confrimacion-de-aumento-a-empleados-municipales-5-desde-julio.pdf"
+    },
+    {
+      "id": "ordenanza-2020-433",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "433",
+      "title": "Autorización a escriturar terreno gomez eva roxana",
+      "description": "",
+      "file": "assets/img/PDFs/2020/433-2020-autorizacion-a-escriturar-terreno-gomez-eva-roxana.pdf"
+    },
+    {
+      "id": "ordenanza-2020-434",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "434",
+      "title": "Ratificación de decreto 99 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/434-2020-ratificacion-de-decreto-99-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-435",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "435",
+      "title": "Ord ratificación de decretos 101 2020 104 2020 106 2020 y 108 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/435-2020-ord-ratificacion-de-decretos-101-2020-104-2020-106-2020-y-108-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-436",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "436",
+      "title": "Ratificación de decreto 109 2020",
+      "description": "",
+      "file": "assets/img/PDFs/2020/436-2020-ratificacion-de-decreto-109-2020.pdf"
+    },
+    {
+      "id": "ordenanza-2020-437",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "437",
+      "title": "Ord confirmación de acuerdo entre DEM y sindicato de empieados municipales 5 octubre",
+      "description": "",
+      "file": "assets/img/PDFs/2020/437-2020-ord-confirmacion-de-acuerdo-entre-dem-y-sindicato-de-empieados-municipales-5-octubre.pdf"
+    },
+    {
+      "id": "ordenanza-2020-438",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "438",
+      "title": "Ordenanza modificación de ordenanza 253 14 antenas",
+      "description": "",
+      "file": "assets/img/PDFs/2020/438-2020-ordenanza-modificacion-de-ordenanza-253-14-antenas.pdf"
+    },
+    {
+      "id": "ordenanza-2020-439",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "439",
+      "title": "Ordenanza autorización para tramitar ante banco bice SA",
+      "description": "",
+      "file": "assets/img/PDFs/2020/439-2020-ordenanza-autorizacion-para-tramitar-ante-banco-bice-sa.pdf"
+    },
+    {
+      "id": "ordenanza-2020-440",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "440",
+      "title": "Autorización a escriturar ferrucci",
+      "description": "",
+      "file": "assets/img/PDFs/2020/440-2020-autorizacion-a-escriturar-ferrucci.pdf"
+    },
+    {
+      "id": "ordenanza-2020-441",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "441",
+      "title": "Prohibición de circulacion de vehículos con canos de escape libre",
+      "description": "",
+      "file": "assets/img/PDFs/2020/441-2020-prohibicion-de-circulacion-de-vehiculos-con-canos-de-escape-libre.pdf"
+    },
+    {
+      "id": "ordenanza-2020-442",
+      "type": "ordinance",
+      "year": 2020,
+      "number": "442",
+      "title": "Ord adhesión a ley micaela garcia",
+      "description": "",
+      "file": "assets/img/PDFs/2020/442-2020-ord-adhesion-a-ley-micaela-garcia.pdf"
+    },
+    {
+      "id": "ordenanza-2021-449",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "449",
+      "title": "Modificación de presupuesto incorporación de categorías",
+      "description": "",
+      "file": "assets/img/PDFs/2021/449-2021-modificacion-de-presupuesto-incorporacion-de-categorias.pdf"
+    },
+    {
+      "id": "ordenanza-2021-450",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "450",
+      "title": "Creación de cargo coordinador administrativo de hospital y adicional a director de hospital",
+      "description": "",
+      "file": "assets/img/PDFs/2021/450-2021-creacion-de-cargo-coordinador-administrativo-de-hospital-y-adicional-a-director-de-hospital.pdf"
+    },
+    {
+      "id": "ordenanza-2021-451",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "451",
+      "title": "Permiso de uso para construcción de centro de desarrollo infantil",
+      "description": "",
+      "file": "assets/img/PDFs/2021/451-2021-PERMISO-DE-USO-PARA-CONSTRUCCION-DE-CENTRO-DE-DESARROLLO-INFANTIL.pdf"
+    },
+    {
+      "id": "ordenanza-2021-452",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "452",
+      "title": "Incremento a empleados de planta permanente 9",
+      "description": "",
+      "file": "assets/img/PDFs/2021/452-2021-INCREMENTO-A-EMPLEADOS-DE-PLANTA-PERMANENTE-9.pdf"
+    },
+    {
+      "id": "ordenanza-2021-453",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "453",
+      "title": "Ord fondo permanente para SAC",
+      "description": "",
+      "file": "assets/img/PDFs/2021/453-2021-ORD.-FONDO-PERMANENTE-PARA-SAC.pdf"
+    },
+    {
+      "id": "ordenanza-2021-454",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "454",
+      "title": "Adquisición de unidad de traslado",
+      "description": "",
+      "file": "assets/img/PDFs/2021/454-2021-ADQUISICION-DE-UNIDAD-DE-TRASLADO.pdf"
+    },
+    {
+      "id": "ordenanza-2021-455",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "455",
+      "title": "Fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2021/455-2021-FONDO-PERMANENTE.pdf"
+    },
+    {
+      "id": "ordenanza-2021-456",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "456",
+      "title": "Ratificación de convenio obra redes colectoras cloacales domiciliarias",
+      "description": "",
+      "file": "assets/img/PDFs/2021/456-2021-RATIFICACION-DE-CONVENIO-OBRA-REDES-COLECTORAS-CLOACALES-DOMICILIARIAS.pdf"
+    },
+    {
+      "id": "ordenanza-2021-457",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "457",
+      "title": "Confirmación de acuerdo con sindicato aumento del 7 agosto",
+      "description": "",
+      "file": "assets/img/PDFs/2021/457-2021-CONFIRMACION-DE-ACUERDO-CON-SINDICATO-AUMENTO-DEL-7-AGOSTO.pdf"
+    },
+    {
+      "id": "ordenanza-2021-458",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "458",
+      "title": "Confirmación de acuerdo con sindicato refrigerio",
+      "description": "",
+      "file": "assets/img/PDFs/2021/458-2021-CONFIRMACION-DE-ACUERDO-CON-SINDICATO-REFRIGERIO.pdf"
+    },
+    {
+      "id": "ordenanza-2021-459",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "459",
+      "title": "Adhesión a ley yolanda",
+      "description": "",
+      "file": "assets/img/PDFs/2021/459-2021-ADHESION-A-LEY-YOLANDA.pdf"
+    },
+    {
+      "id": "ordenanza-2021-460",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "460",
+      "title": "Eximición de tasas y patentamiento a los rodados municipales",
+      "description": "",
+      "file": "assets/img/PDFs/2021/460-2021-EXIMISION-DE-TASAS-Y-PATENTAMIENTO-A-LOS-RODADOS-MUNICIPALES.pdf"
+    },
+    {
+      "id": "ordenanza-2021-461",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "461",
+      "title": "Ratificación de convenio mas vida digna",
+      "description": "",
+      "file": "assets/img/PDFs/2021/461-2021-RATIFICACION-DE-CONVENIO-MAS-VIDA-DIGNA.pdf"
+    },
+    {
+      "id": "ordenanza-2021-462",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "462",
+      "title": "Autorización a aceptacion de donación armitano bonillas",
+      "description": "",
+      "file": "assets/img/PDFs/2021/462-2021-AUTORIZACION-A-ACEPTACION-DE-DONACION-ARMITANO-BONILLAS.pdf"
+    },
+    {
+      "id": "ordenanza-2021-463",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "463",
+      "title": "Confirmación de acuerdo entre DEM y sindicato 7",
+      "description": "",
+      "file": "assets/img/PDFs/2021/463-2021-CONFIRMACION-DE-ACUERDO-ENTRE-DEM-Y-SINDICATO-7.pdf"
+    },
+    {
+      "id": "ordenanza-2021-464",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "464",
+      "title": "Tasa por habilitacion e inspeccion de antenas",
+      "description": "",
+      "file": "assets/img/PDFs/2021/464-2021-TASA-POR-HABILITACION-E-INSPECCION-DE-ANTENAS.pdf"
+    },
+    {
+      "id": "ordenanza-2021-465",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "465",
+      "title": "Terrenos desafectados del dominio público para venta a beneficiarios de programas de viviendas nacionales o provinciales",
+      "description": "",
+      "file": "assets/img/PDFs/2021/465-2021-TERRENOS-DESAFECTADOS-DEL-DOMINIO-PUBLICO-PARA-VENTA-A-BENEFICIARIOS-DE-PROGRAMAS-DE-VIVIENDAS-NACIONALES-O-PROVINCIALES.pdf"
+    },
+    {
+      "id": "ordenanza-2021-466",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "466",
+      "title": "Creación de parque industrial y ente promotor de parque industrial",
+      "description": "",
+      "file": "assets/img/PDFs/2021/466-2021-CREACION-DE-PARQUE-INDUSTRIAL-Y-ENTE-PROMOTOR-DE-PARQUE-INDUSTRIAL.pdf"
+    },
+    {
+      "id": "ordenanza-2021-467",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "467",
+      "title": "Aprobación de factibilidad de suelo de parque industrial",
+      "description": "",
+      "file": "assets/img/PDFs/2021/467-2021-APROBACION-DE-FACTIBILIDAD-DE-SUELO-DE-PARQUE-INDUSTRIAL.pdf"
+    },
+    {
+      "id": "ordenanza-2021-468",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "468",
+      "title": "Aprobación de cod de urbanismo y edificacion de laborde",
+      "description": "",
+      "file": "assets/img/PDFs/2021/468-2021-APROBACION-DE-COD.-DE-URBANISMO-Y-EDIFICACION-DE-LABORDE.pdf"
+    },
+    {
+      "id": "ordenanza-2021-469",
+      "type": "ordinance",
+      "year": 2021,
+      "number": "469",
+      "title": "Ordenanza municipal",
+      "description": "",
+      "file": "assets/img/PDFs/2021/469.pdf"
+    },
+    {
+      "id": "ordenanza-2022-472",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "472",
+      "title": "Concurso de precios por obra de cloacas",
+      "description": "",
+      "file": "assets/img/PDFs/2022/472-2022-CONCURSO-DE-PRECIOS-POR-OBRA-DE-CLOACAS.pdf"
+    },
+    {
+      "id": "ordenanza-2022-473",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "473",
+      "title": "Confirmación de acuerdo con sind de empleados municipales 125",
+      "description": "",
+      "file": "assets/img/PDFs/2022/473-2022-CONFIRMACION-DE-ACUERDO-CON-SIND.-DE-EMPLEADOS-MUNICIPALES-125.pdf"
+    },
+    {
+      "id": "ordenanza-2022-474",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "474",
+      "title": "Confirmación de acuerdo con sindicato de empleados municipales concepto refrigerio",
+      "description": "",
+      "file": "assets/img/PDFs/2022/474-2022-CONFIRMACION-DE-ACUERDO-CON-SINDICATO-DE-EMPLEADOS-MUNICIPALES-CONCEPTO-REFRIGERIO.pdf"
+    },
+    {
+      "id": "ordenanza-2022-475",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "475",
+      "title": "Ratificación de convenio con transporte por b e r",
+      "description": "",
+      "file": "assets/img/PDFs/2022/475-2022-RATIFICACION-DE-CONVENIO-CON-TRANSPORTE-POR-B.E.R.pdf"
+    },
+    {
+      "id": "ordenanza-2022-476",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "476",
+      "title": "Aprobación de compra de chipeadora con fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2022/476-2022-APROBACION-DE-COMPRA-DE-CHIPEADORA-CON-FONDO-PERMANENTE.pdf"
+    },
+    {
+      "id": "ordenanza-2022-477",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "477",
+      "title": "Aprobación de adquisición de dos camiones a traves de toma de crédito en BNA",
+      "description": "",
+      "file": "assets/img/PDFs/2022/477-2022-APROBACION-DE-ADQUISICION-DE-DOS-CAMIONES-A-TRAVES-DE-TOMA-DE-CREDITO-EN-BNA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-478",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "478",
+      "title": "Aprobación de participaciin en fideicomiso de la RAMCC",
+      "description": "",
+      "file": "assets/img/PDFs/2022/478-APROBACION-DE-PARTICIPACIIN-EN-FIDEICOMISO-DE-LA-RAMCC.pdf"
+    },
+    {
+      "id": "ordenanza-2022-479",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "479",
+      "title": "Aprobación y ratificación convenio entre DEM y roviralta",
+      "description": "",
+      "file": "assets/img/PDFs/2022/479-2022-APROBACION-Y-RATIFICACION-CONVENIO-ENTRE-DEM-Y-ROVIRALTA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-480",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "480",
+      "title": "Régimen excepcional de condonacion de intereses 2020 2021",
+      "description": "",
+      "file": "assets/img/PDFs/2022/480-2022-REGIMEN-EXCEPCIONAL-DE-CONDONACION-DE-INTERESES-2020-2021.pdf"
+    },
+    {
+      "id": "ordenanza-2022-481",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "481",
+      "title": "Eximición tasa de servicios a la propiedad a cuerpo activo de bomberos voluntarios de laborde",
+      "description": "",
+      "file": "assets/img/PDFs/2022/481-2022-EXIMISION-TASA-DE-SERVICIOS-A-LA-PROPIEDAD-A-CUERPO-ACTIVO-DE-BOMBEROS-VOLUNTARIOS-DE-LABORDE.pdf"
+    },
+    {
+      "id": "ordenanza-2022-482",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "482",
+      "title": "Ordenanza confirmación de acuerdo con sindicato de empleados municipales 125 mayo",
+      "description": "",
+      "file": "assets/img/PDFs/2022/482-2022-ORDENANZA-CONFIRMACION-DE-ACUERDO-CON-SINDICATO-DE-EMPLEADOS-MUNICIPALES-125-MAYO.pdf"
+    },
+    {
+      "id": "ordenanza-2022-483",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "483",
+      "title": "Ordenanza mensura 7 has staselka",
+      "description": "",
+      "file": "assets/img/PDFs/2022/483-2022-ORDENANZA-MENSURA-7HAS.-STASELKA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-484",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "484",
+      "title": "Ordenanza mensura 9 has staselka",
+      "description": "",
+      "file": "assets/img/PDFs/2022/484-2022-ORDENANZA-MENSURA-9HAS.-STASELKA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-485",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "485",
+      "title": "Ordenanza ratificase convenio por vivienda semilla municipio",
+      "description": "",
+      "file": "assets/img/PDFs/2022/485-2022-ORDENANZA-RATIFICASE-CONVENIO-POR-VIVIENDA-SEMILLA-MUNICIPIO.pdf"
+    },
+    {
+      "id": "ordenanza-2022-486",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "486",
+      "title": "Semilla",
+      "description": "",
+      "file": "assets/img/PDFs/2022/486-semilla.pdf"
+    },
+    {
+      "id": "ordenanza-2022-487",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "487",
+      "title": "Ordenanza municipal",
+      "description": "",
+      "file": "assets/img/PDFs/2022/487.pdf"
+    },
+    {
+      "id": "ordenanza-2022-488",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "488",
+      "title": "Confirmación de acuerdo con sindicato segundo semestre",
+      "description": "",
+      "file": "assets/img/PDFs/2022/488-2022-CONFIRMACION-DE-ACUERDO-CON-SINDICATO-SEGUNDO-SEMESTRE.pdf"
+    },
+    {
+      "id": "ordenanza-2022-489",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "489",
+      "title": "Ratificación de convenio por programa semilla",
+      "description": "",
+      "file": "assets/img/PDFs/2022/489-2022-RATIFICACION-DE-CONVENIO-POR-PROGRAMA-SEMILLA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-490",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "490",
+      "title": "Ratificación de adenda por programa semilla",
+      "description": "",
+      "file": "assets/img/PDFs/2022/490-2022-RATIFICACION-DE-ADENDA-POR-PROGRAMA-SEMILLA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-491",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "491",
+      "title": "Declaración de interés municipal a jornada pedagogica",
+      "description": "",
+      "file": "assets/img/PDFs/2022/491-2022-DECLARACION-DE-INTERES-MUNICIPAL-A-JORNADA-PEDAGOGICA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-492",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "492",
+      "title": "Aprobación fondo permanente reconstruccion de planta recicladora",
+      "description": "",
+      "file": "assets/img/PDFs/2022/492-2022-APROBACION-FONDO-PERMANENTE-RECONSTRUCCION-DE-PLANTA-RECICLADORA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-493",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "493",
+      "title": "Ratificación de decreto 127 2022 por certificado de factibilidad",
+      "description": "",
+      "file": "assets/img/PDFs/2022/493-2022-RATIFICACION-DE-DECRETO-127-2022-POR-CERTIFICADO-DE-FACTIBILIDAD.pdf"
+    },
+    {
+      "id": "ordenanza-2022-494",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "494",
+      "title": "Ratificación de decreto 128 2022",
+      "description": "",
+      "file": "assets/img/PDFs/2022/494-2022-RATIFICACION-DE-DECRETO-128-2022.pdf"
+    },
+    {
+      "id": "ordenanza-2022-496",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "496",
+      "title": "Ordenanza antenas",
+      "description": "",
+      "file": "assets/img/PDFs/2022/496-2022-ORDENANZA-ANTENAS.pdf"
+    },
+    {
+      "id": "ordenanza-2022-497",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "497",
+      "title": "Ordenanza adenda de noviembre convenios",
+      "description": "",
+      "file": "assets/img/PDFs/2022/497-2022-ORDENANZA-ADENDA-DE-NOVIEMBRE-CONVENIOS.pdf"
+    },
+    {
+      "id": "ordenanza-2022-498",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "498",
+      "title": "Rectificación de ordenanza 471 2021 incorporación de cuenta semilla",
+      "description": "",
+      "file": "assets/img/PDFs/2022/498-2022-RECTIFICACION-DE-ORDENANZA-471-2021-INCORPORACION-DE-CUENTA-SEMILLA.pdf"
+    },
+    {
+      "id": "ordenanza-2022-499",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "499",
+      "title": "Confirmación de acuerdo con sindicato de empleados municipales dic 22 y enero23",
+      "description": "",
+      "file": "assets/img/PDFs/2022/499-2022-CONFIRMACION-DE-ACUERDO-CON-SINDICATO-DE-EMPLEADOS-MUNICIPALES-DIC.22-Y-ENERO23.pdf"
+    },
+    {
+      "id": "ordenanza-2022-500",
+      "type": "ordinance",
+      "year": 2022,
+      "number": "500",
+      "title": "Ordenanza municipal",
+      "description": "",
+      "file": "assets/img/PDFs/2022/500.pdf"
+    },
+    {
+      "id": "ordenanza-2023-503",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "503",
+      "title": "Aprobación de plano de mensura y subdivisión titular roviralta",
+      "description": "",
+      "file": "assets/img/PDFs/2023/503-2023-APROBACION-DE-PLANO-DE-MENSURA-Y-SUBDIVISION-TITULAR-ROVIRALTA.pdf"
+    },
+    {
+      "id": "ordenanza-2023-504",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "504",
+      "title": "Aprobación plano de mensura y subdivisión titular bonillas",
+      "description": "",
+      "file": "assets/img/PDFs/2023/504-2023-APROBACION-PLANO-DE-MENSURA-Y-SUBDIVISION-TITULAR-BONILLAS.pdf"
+    },
+    {
+      "id": "ordenanza-2023-505",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "505",
+      "title": "Aprobación acuerdo con sind de empl municipales primer semestre",
+      "description": "",
+      "file": "assets/img/PDFs/2023/505-2023-APROBACION-ACUERDO-CON-SIND.-DE-EMPL.-MUNICIPALES-PRIMER-SEMESTRE.pdf"
+    },
+    {
+      "id": "ordenanza-2023-506",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "506",
+      "title": "Autorización para escriturar pereletegui",
+      "description": "",
+      "file": "assets/img/PDFs/2023/506-2023-AUTORIZACION-PARA-ESCRITURAR-PERELETEGUI.pdf"
+    },
+    {
+      "id": "ordenanza-2023-507",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "507",
+      "title": "Convenio c on secretaria de transporte BEG",
+      "description": "",
+      "file": "assets/img/PDFs/2023/507-2023-CONVENIO-C-ON-SECRETARIA-DE-TRANSPORTE-BEG.pdf"
+    },
+    {
+      "id": "ordenanza-2023-508",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "508",
+      "title": "Fondo permanente obra reparacion de pavimento",
+      "description": "",
+      "file": "assets/img/PDFs/2023/508-2023-FONDO-PERMANENTE-OBRA-REPARACION-DE-PAVIMENTO.pdf"
+    },
+    {
+      "id": "ordenanza-2023-509",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "509",
+      "title": "Aprobación de plano de mensura y subdivisión romaldi",
+      "description": "",
+      "file": "assets/img/PDFs/2023/509-2022-APROBACION-DE-PLANO-DE-MENSURA-Y-SUBDIVISION-ROMALDI.pdf"
+    },
+    {
+      "id": "ordenanza-2023-510",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "510",
+      "title": "Aprobación de plano de mensura y subdivisión olimpo 1",
+      "description": "",
+      "file": "assets/img/PDFs/2023/510-2023-APROBACION-DE-PLANO-DE-MENSURA-Y-SUBDIVISION-OLIMPO-1.pdf"
+    },
+    {
+      "id": "ordenanza-2023-511",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "511",
+      "title": "Aprobación de plano de mensura y subdivisión olimpo 2 da calle",
+      "description": "",
+      "file": "assets/img/PDFs/2023/511-2023-APROBACION-DE-PLANO-DE-MENSURA-Y-SUBDIVISION-OLIMPO-2DA-CALLE.pdf"
+    },
+    {
+      "id": "ordenanza-2023-512",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "512",
+      "title": "Aprobación plano de mensura y subdivisión bulgarelli",
+      "description": "",
+      "file": "assets/img/PDFs/2023/512-2023-APROBACION-PLANO-DE-MENSURA-Y-SUBDIVISION-BULGARELLI.pdf"
+    },
+    {
+      "id": "ordenanza-2023-513",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "513",
+      "title": "Fondo permanente para SAC",
+      "description": "",
+      "file": "assets/img/PDFs/2023/513-2023-FONDO-PERMANENTE-PARA-SAC.pdf"
+    },
+    {
+      "id": "ordenanza-2023-514",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "514",
+      "title": "Modificación de presupuesto cetegorias",
+      "description": "",
+      "file": "assets/img/PDFs/2023/514-2023-MODIFICACION-DE-PRESUPUESTO-CETEGORIAS.pdf"
+    },
+    {
+      "id": "ordenanza-2023-515",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "515",
+      "title": "Aprobación de plan de pagos",
+      "description": "",
+      "file": "assets/img/PDFs/2023/515-2023-APROBACION-DE-PLAN-DE-PAGOS.pdf"
+    },
+    {
+      "id": "ordenanza-2023-516",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "516",
+      "title": "Autorización de incremento a empleados municipales de planta permanente segundo semestre",
+      "description": "",
+      "file": "assets/img/PDFs/2023/516-2023-AUTORIZACION-DE-INCREMENTO-A-EMPLEADOS-MUNICIPALES-DE-PLANTA-PERMANENTE-SEGUNDO-SEMESTRE.pdf"
+    },
+    {
+      "id": "ordenanza-2023-518",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "518",
+      "title": "Autorización a suscribir convenio con ministerio de educación por obra reparacion de techo escuela dardo rocha",
+      "description": "",
+      "file": "assets/img/PDFs/2023/518-2023-AUTORIZACION-A-SUSCRIBIR-CONVENIO-CON-MINISTERIO-DE-EDUCACION-POR-OBRA-REPARACION-DE-TECHO-ESCUELA-DARDO-ROCHA-.pdf"
+    },
+    {
+      "id": "ordenanza-2023-519",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "519",
+      "title": "Aprobación de mensura y subdivisión",
+      "description": "",
+      "file": "assets/img/PDFs/2023/519-2023-APROBACION-DE-MENSURA-Y-SUBDIVISION.pdf"
+    },
+    {
+      "id": "ordenanza-2023-520",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "520",
+      "title": "Autorización para escriturar",
+      "description": "",
+      "file": "assets/img/PDFs/2023/520-2023-AUTORIZACION-PARA-ESCRITURAR.pdf"
+    },
+    {
+      "id": "ordenanza-2023-521",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "521",
+      "title": "Modificación tasas por estructuras portantes",
+      "description": "",
+      "file": "assets/img/PDFs/2023/521-2023-MODIFICACION-TASAS-POR-ESTRUCTURAS-PORTANTES.pdf"
+    },
+    {
+      "id": "ordenanza-2023-522",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "522",
+      "title": "Desafectacion de terrenos para beneficiarios de programa semilla",
+      "description": "",
+      "file": "assets/img/PDFs/2023/522-2023-DESAFECTACION-DE-TERRENOS-PARA-BENEFICIARIOS-DE-PROGRAMA-SEMILLA.pdf"
+    },
+    {
+      "id": "ordenanza-2023-523",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "523",
+      "title": "Adjudicación de terrenos a beneficiarios de programa semilla",
+      "description": "",
+      "file": "assets/img/PDFs/2023/523-2023-ADJUDICACION-DE-TERRENOS-A-BENEFICIARIOS-DE-PROGRAMA-SEMILLA.pdf"
+    },
+    {
+      "id": "ordenanza-2023-524",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "524",
+      "title": "Incorporación al dominio público pasaje semilla",
+      "description": "",
+      "file": "assets/img/PDFs/2023/524-2023-INCORPORACION-AL-DOMINIO-PUBLICO-PASAJE-SEMILLA.pdf"
+    },
+    {
+      "id": "ordenanza-2023-525",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "525",
+      "title": "Aprobación mensura para construcción de conjunto inmobiliario",
+      "description": "",
+      "file": "assets/img/PDFs/2023/525-2023-APROBACION-MENSURA-PARA-CONSTRUCCION-DE-CONJUNTO-INMOBILIARIO.pdf"
+    },
+    {
+      "id": "ordenanza-2023-526",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "526",
+      "title": "Tarifaria 2024",
+      "description": "",
+      "file": "assets/img/PDFs/2023/526-2023-TARIFARIA-2024.pdf"
+    },
+    {
+      "id": "ordenanza-2023-527",
+      "type": "ordinance",
+      "year": 2023,
+      "number": "527",
+      "title": "Presupuesto 2024",
+      "description": "",
+      "file": "assets/img/PDFs/2023/527-2023-PRESUPUESTO-2024.pdf"
+    },
+    {
+      "id": "ordenanza-2024-528",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "528",
+      "title": "Aprobación de reposicion de pavimento de hormigon con fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2024/528-2024-APROBACION-DE-REPOSICION-DE-PAVIMENTO-DE-HORMIGON-CON-FONDO-PERMANENTE.pdf"
+    },
+    {
+      "id": "ordenanza-2024-529",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "529",
+      "title": "Confirmación de acuerdo entre DEM y sindicato enero",
+      "description": "",
+      "file": "assets/img/PDFs/2024/529-2024-CONFIRMACION-DE-ACUERDO-ENTRE-DEM-Y-SINDICATO-ENERO.pdf"
+    },
+    {
+      "id": "ordenanza-2024-530",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "530",
+      "title": "Confirmación acuerdo entre DEM y sindicato por conceptos de asistencia y puntualidad",
+      "description": "",
+      "file": "assets/img/PDFs/2024/530-2024-CONFIRMACION-ACUERDO-ENTRE-DEM-Y-SINDICATO-POR-CONCEPTOS-DE-ASISTENCIA-Y-PUNTUALIDAD.pdf"
+    },
+    {
+      "id": "ordenanza-2024-531",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "531",
+      "title": "Confirmación de acuerdo entre DEM y sindicato febrero",
+      "description": "",
+      "file": "assets/img/PDFs/2024/531-2024-CONFIRMACION-DE-ACUERDO-ENTRE-DEM-Y-SINDICATO-FEBRERO.pdf"
+    },
+    {
+      "id": "ordenanza-2024-532",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "532",
+      "title": "Prestar acuerdo por designación de juez de faltas",
+      "description": "",
+      "file": "assets/img/PDFs/2024/532-2024-PRESTAR-ACUERDO-POR-DESIGNACION-DE-JUEZ-DE-FALTAS.pdf"
+    },
+    {
+      "id": "ordenanza-2024-533",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "533",
+      "title": "Autorización a suscribir convenio con direccion de vialidad",
+      "description": "",
+      "file": "assets/img/PDFs/2024/533-2024-AUTORIZACION-A-SUSCRIBIR-CONVENIO-CON-DIRECCION-DE-VIALIDAD.pdf"
+    },
+    {
+      "id": "ordenanza-2024-534",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "534",
+      "title": "Ratificación de convenio con secretaria de trasporte por BEG",
+      "description": "",
+      "file": "assets/img/PDFs/2024/534-2024-RATIFICACION-DE-CONVENIO-CON-SECRETARIA-DE-TRASPORTE-POR-BEG.pdf"
+    },
+    {
+      "id": "ordenanza-2024-535",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "535",
+      "title": "Incremento salarial enero 2024 derogacion de ord 529",
+      "description": "",
+      "file": "assets/img/PDFs/2024/535-2024-INCREMENTO-SALARIAL-ENERO-2024-DEROGACION-DE-ORD.-529.pdf"
+    },
+    {
+      "id": "ordenanza-2024-536",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "536",
+      "title": "Confirmación de acuerdo entre DEM y sindicato incrementos salariales de marzo abril mayo y junio",
+      "description": "",
+      "file": "assets/img/PDFs/2024/536-2024-CONFIRMACION-DE-ACUERDO-ENTRE-DEM-Y-SINDICATO-INCREMENTOS-SALARIALES-DE-MARZO-ABRIL-MAYO-Y-JUNIO.pdf"
+    },
+    {
+      "id": "ordenanza-2024-537",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "537",
+      "title": "Acuerdo por designación de asesor letrado",
+      "description": "",
+      "file": "assets/img/PDFs/2024/537-2024-ACUERDO-POR-DESIGNACION-DE-ASESOR-LETRADO.pdf"
+    },
+    {
+      "id": "ordenanza-2024-538",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "538",
+      "title": "Adhesión a decreto provincial 66 2024 coordinacion local de educación",
+      "description": "",
+      "file": "assets/img/PDFs/2024/538-2024-ADHESION-A-DECRETO-PROVINCIAL-66-2024-COORDINACION-LOCAL-DE-EDUCACION.pdf"
+    },
+    {
+      "id": "ordenanza-2024-539",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "539",
+      "title": "Auorizacion para tomar crédito para compra de camiones",
+      "description": "",
+      "file": "assets/img/PDFs/2024/539-2024-AUORIZACION-PARA-TOMAR-CREDITO-PARA-COMPRA-DE-CAMIONES.pdf"
+    },
+    {
+      "id": "ordenanza-2024-540",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "540",
+      "title": "Aprobación de mensura y subdivisión",
+      "description": "",
+      "file": "assets/img/PDFs/2024/540-2024-Aprobacion-de-mensura-y-subdivision.pdf"
+    },
+    {
+      "id": "ordenanza-2024-541",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "541",
+      "title": "Autorización de convenio con ministerio de educación obra techo escuela dardo rocha",
+      "description": "",
+      "file": "assets/img/PDFs/2024/541-2024-Autorizacion-de-convenio-con-Ministerio-de-Educacion-Obra-techo-escuela-Dardo-Rocha.pdf"
+    },
+    {
+      "id": "ordenanza-2024-542",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "542",
+      "title": "Adhesión a ley pcial plan director de lucha contra el dengue",
+      "description": "",
+      "file": "assets/img/PDFs/2024/542-2024-Adhesion-a-Ley-Pcial.-Plan-Director-de-lucha-contra-el-Dengue.pdf"
+    },
+    {
+      "id": "ordenanza-2024-543",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "543",
+      "title": "Fondo permanente reposicion de pavimento",
+      "description": "",
+      "file": "assets/img/PDFs/2024/543-2024-Fondo-permanente-Reposicion-de-pavimento.pdf"
+    },
+    {
+      "id": "ordenanza-2024-544",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "544",
+      "title": "Sistema de gestión integral de neumáticos fuera de uso compressed",
+      "description": "",
+      "file": "assets/img/PDFs/2024/544-2024-Sistema-de-Gestion-integral-de-neumaticos-fuera-de-uso_compressed.pdf"
+    },
+    {
+      "id": "ordenanza-2024-545",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "545",
+      "title": "Ordenanza modificación de tarifaria 2024",
+      "description": "",
+      "file": "assets/img/PDFs/2024/545-2024-ORDENANZA-MODIFICACION-DE-TARIFARIA-2024.pdf"
+    },
+    {
+      "id": "ordenanza-2024-546",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "546",
+      "title": "Rectificación de presupuesto nuevas categorías",
+      "description": "",
+      "file": "assets/img/PDFs/2024/546-2024-RECTIFICACION-DE-PRESUPUESTO-NUEVAS-CATEGORIAS.pdf"
+    },
+    {
+      "id": "ordenanza-2024-547",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "547",
+      "title": "Ordenanza adhesión a ley provincial no10 954 sistema integrado de seguridad",
+      "description": "",
+      "file": "assets/img/PDFs/2024/547-2024-ORDENANZA-ADHESION-A-LEY-PROVINCIAL-No10.954-SISTEMA-INTEGRADO-DE-SEGURIDAD.pdf"
+    },
+    {
+      "id": "ordenanza-2024-548",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "548",
+      "title": "Confirmación de acuerdo con sindicato de empleados municipales 8 julio",
+      "description": "",
+      "file": "assets/img/PDFs/2024/548-2024-CONFIRMACION-DE-ACUERDO-CON-SINDICATO-DE-EMPLEADOS-MUNICIPALES-8-JULIO.pdf"
+    },
+    {
+      "id": "ordenanza-2024-549",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "549",
+      "title": "Ordenanza declaración de interés municipal expo laborde 3o edicion",
+      "description": "",
+      "file": "assets/img/PDFs/2024/549-2024-ORDENANZA-DECLARACION-DE-INTERES-MUNICIPAL-EXPO-LABORDE-3o-EDICION.pdf"
+    },
+    {
+      "id": "ordenanza-2024-550",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "550",
+      "title": "Ordenanza confirmación de acuerdo entre DEM y sindicato de empleados municipales agosto y setiembre",
+      "description": "",
+      "file": "assets/img/PDFs/2024/550-2024-ORDENANZA-CONFIRMACION-DE-ACUERDO-ENTRE-DEM-Y-SINDICATO-DE-EMPLEADOS-MUNICIPALES-AGOSTO-Y-SETIEMBRE.pdf"
+    },
+    {
+      "id": "ordenanza-2024-551",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "551",
+      "title": "Ordenanza confirmación de acuerdo entre DEM y sindicato oct nov y dic",
+      "description": "",
+      "file": "assets/img/PDFs/2024/551-2024-ORDENANZA-CONFIRMACION-DE-ACUERDO-ENTRE-DEM-Y-SINDICATO-OCT.-NOV.-Y-DIC.pdf"
+    },
+    {
+      "id": "ordenanza-2024-552",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "552",
+      "title": "Ordenanza tasa por antenas y estructuras para el año 2025",
+      "description": "",
+      "file": "assets/img/PDFs/2024/552-2024-ORDENANZA-TASA-POR-ANTENAS-Y-ESTRUCTURAS-PARA-EL-ANO-2025.pdf"
+    },
+    {
+      "id": "ordenanza-2024-553",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "553",
+      "title": "Rectificación de presupuesto 2024",
+      "description": "",
+      "file": "assets/img/PDFs/2024/553-2024-Rectificacion-de-Presupuesto-2024.pdf"
+    },
+    {
+      "id": "ordenanza-2024-554",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "554",
+      "title": "Aprobación de proyecto reposicion de pavimento de hormigon con fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2024/554-2024-Aprobacion-de-Proyecto-Reposicion-de-pavimento-de-hormigon-con-Fondo-Permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2024-555",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "555",
+      "title": "Tarifaria 2025",
+      "description": "",
+      "file": "assets/img/PDFs/2024/555-2024-Tarifaria-2025.pdf"
+    },
+    {
+      "id": "ordenanza-2024-556",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "556",
+      "title": "Presupuesto 2025",
+      "description": "",
+      "file": "assets/img/PDFs/2024/556-2024-Presupuesto-2025.pdf"
+    },
+    {
+      "id": "ordenanza-2024-557",
+      "type": "ordinance",
+      "year": 2024,
+      "number": "557",
+      "title": "Ratificación de convenio entre DEM y secretaria de transporte por boleto educativo cordobes",
+      "description": "",
+      "file": "assets/img/PDFs/2024/557-2024-Ratificacion-de-Convenio-entre-DEM-y-Secretaria-de-Transporte-por-Boleto-Educativo-Cordobes.pdf"
+    },
+    {
+      "id": "ordenanza-2025-560",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "560",
+      "title": "Confirmación de acuerdo entre DEM y sindicato de empleados municipales incrementos feb marzo y abril",
+      "description": "",
+      "file": "assets/img/PDFs/2025/560-2025-CONFIRMACION-DE-ACUERDO-ENTRE-DEM-Y-SINDICATO-DE-EMPLEADOS-MUNICIPALES-INCREMENTOS-FEB.-MARZO-Y-ABRIL.pdf"
+    },
+    {
+      "id": "ordenanza-2025-561",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "561",
+      "title": "Adhesión al nomenclador de APROSS",
+      "description": "",
+      "file": "assets/img/PDFs/2025/561-2025-ADHESION-AL-NOMENCLADOR-DE-APROSS.pdf"
+    },
+    {
+      "id": "ordenanza-2025-562",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "562",
+      "title": "Autorización a DEM a escriturar",
+      "description": "",
+      "file": "assets/img/PDFs/2025/562-2025-AUTORIZACION-A-DEM-A-ESCRITURAR.pdf"
+    },
+    {
+      "id": "ordenanza-2025-563",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "563",
+      "title": "Autorización a DEM a vender ocho lotes en zona comercial de area industrial",
+      "description": "",
+      "file": "assets/img/PDFs/2025/563-2025-AUTORIZACION-A-DEM-A-VENDER-OCHO-LOTES-EN-ZONA-COMERCIAL-DE-AREA-INDUSTRIAL.pdf"
+    },
+    {
+      "id": "ordenanza-2025-564",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "564",
+      "title": "Denominación de pasaje ramona cornejo la cautiva",
+      "description": "",
+      "file": "assets/img/PDFs/2025/564-2025-DENOMINACION-DE-PASAJE-RAMONA-CORNEJO-LA-CAUTIVA.pdf"
+    },
+    {
+      "id": "ordenanza-2025-565",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "565",
+      "title": "Autorización para escriturar terrenos d´andrea y aguirre",
+      "description": "",
+      "file": "assets/img/PDFs/2025/565-2025-AUTORIZACION-PARA-ESCRITURAR-TERRENOS-D´ANDREA-Y-AGUIRRE.pdf"
+    },
+    {
+      "id": "ordenanza-2025-566",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "566",
+      "title": "Declaración de interés general municipal al proyecto eco nocturno",
+      "description": "",
+      "file": "assets/img/PDFs/2025/566-2025-Declaracion-de-Interes-general-municipal-al-proyecto-Eco-Nocturno.pdf"
+    },
+    {
+      "id": "ordenanza-2025-567",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "567",
+      "title": "Confirmación de acuerdo entre DEM y sindicato incremento de mayo",
+      "description": "",
+      "file": "assets/img/PDFs/2025/567-2025-Confirmacion-de-acuerdo-entre-DEM-y-Sindicato-incremento-de-mayo.pdf"
+    },
+    {
+      "id": "ordenanza-2025-568",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "568",
+      "title": "Aprobación para tomar fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2025/568-2025-Aprobacion-para-tomar-Fondo-Permanente-.pdf"
+    },
+    {
+      "id": "ordenanza-2025-569",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "569",
+      "title": "Asistencia y puntualidad",
+      "description": "",
+      "file": "assets/img/PDFs/2025/569-2025-ASISTENCIA-Y-PUNTUALIDAD.pdf"
+    },
+    {
+      "id": "ordenanza-2025-570",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "570",
+      "title": "Autorización a escriturar gonzalez",
+      "description": "",
+      "file": "assets/img/PDFs/2025/570-2025-AUTORIZACION-A-ESCRITURAR-GONZALEZ.pdf"
+    },
+    {
+      "id": "ordenanza-2025-571",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "571",
+      "title": "Ordenanza autorización de venta",
+      "description": "",
+      "file": "assets/img/PDFs/2025/571-2025-ORDENANZA-AUTORIZACION-DE-VENTA.pdf"
+    },
+    {
+      "id": "ordenanza-2025-572",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "572",
+      "title": "Confirmación de acuerdo con sindicato de empleados municipales",
+      "description": "",
+      "file": "assets/img/PDFs/2025/572-2025-CONFIRMACION-DE-ACUERDO-CON-SINDICATO-DE-EMPLEADOS-MUNICIPALES.pdf"
+    },
+    {
+      "id": "ordenanza-2025-573",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "573",
+      "title": "Ordenanza aprobación de proyecto reposicion de pavimento con fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2025/573-2025-Ordenanza-Aprobacion-de-proyecto-Reposicion-de-pavimento-con-Fondo-Permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2025-574",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "574",
+      "title": "Ordenanza convalidacion de acuerdo por obra IPEA ampliacion de albergue",
+      "description": "",
+      "file": "assets/img/PDFs/2025/574-2025-ordenanza-convalidacion-de-acuerdo-por-obra-IPEA-Ampliacion-de-albergue.pdf"
+    },
+    {
+      "id": "ordenanza-2025-575",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "575",
+      "title": "Confirmación de acuerdo con sindicato incrementos de noviembre y enero 2026",
+      "description": "",
+      "file": "assets/img/PDFs/2025/575-2025-Confirmacion-de-acuerdo-con-Sindicato-Incrementos-de-noviembre-y-enero-2026.pdf"
+    },
+    {
+      "id": "ordenanza-2025-576",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "576",
+      "title": "Autorización para esciturar tulza mariana",
+      "description": "",
+      "file": "assets/img/PDFs/2025/576-2025-Autorizacion-para-esciturar-Tulza-Mariana.pdf"
+    },
+    {
+      "id": "ordenanza-2025-577",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "577",
+      "title": "Modificación de cod de urbanismo y edificacion altura",
+      "description": "",
+      "file": "assets/img/PDFs/2025/577-2025-Modificacion-de-Cod.-de-Urbanismo-y-Edificacion-Altura.pdf"
+    },
+    {
+      "id": "ordenanza-2025-578",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "578",
+      "title": "Facultad para remover vehículos en infraccion",
+      "description": "",
+      "file": "assets/img/PDFs/2025/578-2025-FACULTAD-PARA-REMOVER-VEHICULOS-EN-INFRACCION.pdf"
+    },
+    {
+      "id": "ordenanza-2025-579",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "579",
+      "title": "Facultad para tomar y gestionar en fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2025/579-2025-FACULTAD-PARA-TOMAR-Y-GESTIONAR-EN-FONDO-PERMANENTE.pdf"
+    },
+    {
+      "id": "ordenanza-2025-580",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "580",
+      "title": "Tasa por habilitacion y estudio de factibilidad de antenas",
+      "description": "",
+      "file": "assets/img/PDFs/2025/580-2025-TASA-POR-HABILITACION-Y-ESTUDIO-DE-FACTIBILIDAD-DE-ANTENAS.pdf"
+    },
+    {
+      "id": "ordenanza-2025-581",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "581",
+      "title": "Ordenanza tarifaria 2026 1",
+      "description": "",
+      "file": "assets/img/PDFs/2025/581-2025-ORDENANZA-TARIFARIA-2026-1.pdf"
+    },
+    {
+      "id": "ordenanza-2025-582",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "582",
+      "title": "Ordenanza general de presupuesto 2026",
+      "description": "",
+      "file": "assets/img/PDFs/2025/582-2025-ORDENANZA-GENERAL-DE-PRESUPUESTO-2026.pdf"
+    },
+    {
+      "id": "ordenanza-2025-558",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "558",
+      "title": "Acuerdo federal",
+      "description": "",
+      "file": "assets/img/PDFs/2025/Ordenanza-558-2025-Acuerdo-Federal.pdf"
+    },
+    {
+      "id": "ordenanza-2025-559",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "559",
+      "title": "Obligatoriedad de pago redes colectoras cloacales domiciliarias",
+      "description": "",
+      "file": "assets/img/PDFs/2025/ORDENANZA-559-2025-OBLIGATORIEDAD-DE-PAGO-REDES-COLECTORAS-CLOACALES-DOMICILIARIAS.pdf"
+    },
+    {
+      "id": "ordenanza-2025-presupuesto-2026-planillas-de-ingresos-y-egresos",
+      "type": "ordinance",
+      "year": 2025,
+      "number": "",
+      "title": "Presupuesto 2026 planillas de ingresos y egresos",
+      "description": "",
+      "file": "assets/img/PDFs/2025/Presupuesto-2026-Planillas-de-Ingresos-y-Egresos.pdf"
+    },
+    {
+      "id": "ordenanza-2026-583",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "583",
+      "title": "Confirmación de acuerdo entre DEM y sindicato de empleados municipales febrero",
+      "description": "",
+      "file": "assets/img/PDFs/2026/583-2026-CONFIRMACION-DE-ACUERDO-ENTRE-DEM-Y-SINDICATO-DE-EMPLEADOS-MUNICIPALES-FEBRERO.pdf"
+    },
+    {
+      "id": "ordenanza-2026-584",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "584",
+      "title": "Derogacion de ordenanza 579 2025",
+      "description": "",
+      "file": "assets/img/PDFs/2026/584-2026-Derogacion-de-Ordenanza-579-2025.pdf"
+    },
+    {
+      "id": "ordenanza-2026-585",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "585",
+      "title": "Aprobación de obra reposicion de pavimento con fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2026/585-2026-Aprobacion-de-Obra-Reposicion-de-pavimento-con-Fondo-Permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2026-586",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "586",
+      "title": "Autorización para tramitar escrituración gratuita 6 beneficiarios",
+      "description": "",
+      "file": "assets/img/PDFs/2026/586-2026-AUTORIZACION-PARA-TRAMITAR-ESCRITURACION-GRATUITA-6-BENEFICIARIOS.pdf"
+    },
+    {
+      "id": "ordenanza-2026-587",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "587",
+      "title": "Facultad para tomar fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2026/587-2026-FACULTAD-PARA-TOMAR-FONDO-PERMANENTE.pdf"
+    },
+    {
+      "id": "ordenanza-2026-588",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "588",
+      "title": "Autorización para escriturar tosi juan martin",
+      "description": "",
+      "file": "assets/img/PDFs/2026/588-2026-AUTORIZACION-PARA-ESCRITURAR-TOSI-JUAN-MARTIN.pdf"
+    },
+    {
+      "id": "ordenanza-2026-589",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "589",
+      "title": "Régimen excepcional de facilidades de pago hasta 30 11 2026",
+      "description": "",
+      "file": "assets/img/PDFs/2026/589-2026-Regimen-excepcional-de-facilidades-de-pago-hasta-30-11-2026.pdf"
+    },
+    {
+      "id": "ordenanza-2026-590",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "590",
+      "title": "Venta de lotes 7 y 8 de area comercial en parque industrial",
+      "description": "",
+      "file": "assets/img/PDFs/2026/590-2026-VENTA-DE-LOTES-7-Y-8-DE-AREA-COMERCIAL-EN-PARQUE-INDUSTRIAL.pdf"
+    },
+    {
+      "id": "ordenanza-2026-591",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "591",
+      "title": "Ord confirmación de acuerdo por incremento salarial a empleados municipales de planta permanente y contratados julio y agosto",
+      "description": "",
+      "file": "assets/img/PDFs/2026/591-2026-Ord.-Confirmacion-de-acuerdo-por-incremento-salarial-a-empleados-municipales-de-planta-permanente-y-contratados-julio-y-agosto.pdf"
+    },
+    {
+      "id": "ordenanza-2026-592",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "592",
+      "title": "Disposición de instalación de arcos limitadores de altura",
+      "description": "",
+      "file": "assets/img/PDFs/2026/592-2026-Disposicion-de-instalacion-de-arcos-limitadores-de-altura.pdf"
+    },
+    {
+      "id": "ordenanza-2026-593",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "593",
+      "title": "Facultad para restringir el suministro de agua potable a deudores",
+      "description": "",
+      "file": "assets/img/PDFs/2026/593-2026-Facultad-para-restringir-el-suministro-de-agua-potable-a-deudores.pdf"
+    },
+    {
+      "id": "ordenanza-2026-594",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "594",
+      "title": "Aprobación de proyecto reposicion de pavimento con fondo permanente",
+      "description": "",
+      "file": "assets/img/PDFs/2026/594-2026-Aprobacion-de-proyecto-Reposicion-de-pavimento-con-Fondo-Permanente.pdf"
+    },
+    {
+      "id": "ordenanza-2026-595",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "595",
+      "title": "Creación de paseo de la juventud",
+      "description": "",
+      "file": "assets/img/PDFs/2026/595-2026-Creacion-de-Paseo-de-la-Juventud.pdf"
+    },
+    {
+      "id": "ordenanza-2026-596",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "596",
+      "title": "Confirmación de acuerdo con sindicato de empleados municipales por incremento septiembre y octubre",
+      "description": "",
+      "file": "assets/img/PDFs/2026/596-2026-Confirmacion-de-acuerdo-con-Sindicato-de-Empleados-Municipales-por-incremento-septiembre-y-octubre.pdf"
+    },
+    {
+      "id": "ordenanza-2026-597",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "597",
+      "title": "Reconocimiento de posesion y utilidad pública calle paralela a molino",
+      "description": "",
+      "file": "assets/img/PDFs/2026/597-2026-Reconocimiento-de-posesion-y-utilidad-publica-calle-paralela-a-Molino.pdf"
+    },
+    {
+      "id": "ordenanza-2026-598",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "598",
+      "title": "Autorización a escriturar canneza lagos",
+      "description": "",
+      "file": "assets/img/PDFs/2026/598-2026-Autorizacion-a-escriturar-Canneza-Lagos.pdf"
+    },
+    {
+      "id": "ordenanza-2026-599",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "599",
+      "title": "Obligatoriedad de pago de obra pública de redes colectoras cloacales segunda etapa",
+      "description": "",
+      "file": "assets/img/PDFs/2026/599-2026-Obligatoriedad-de-pago-de-obra-publica-de-Redes-colectoras-cloacales-Segunda-etapa.pdf"
+    },
+    {
+      "id": "ordenanza-2026-600",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "600",
+      "title": "Autorización para escriturar pistone anabela",
+      "description": "",
+      "file": "assets/img/PDFs/2026/600-2026-AUTORIZACION-PARA-ESCRITURAR-PISTONE-ANABELA.pdf"
+    },
+    {
+      "id": "ordenanza-2026-601",
+      "type": "ordinance",
+      "year": 2026,
+      "number": "601",
+      "title": "Autorización a realizar transferencia de terreno en zona comercial de parque industrial",
+      "description": "",
+      "file": "assets/img/PDFs/2026/601-2026-AUTORIZACION-A-REALIZAR-TRANSFERENCIA-DE-TERRENO-EN-ZONA-COMERCIAL-DE-PARQUE-INDUSTRIAL.pdf"
+    }
   ]
 }

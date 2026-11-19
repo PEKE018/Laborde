@@ -1,0 +1,14 @@
+{
+  "_nota": "Contenido histórico real. Editar este archivo directamente; no cargar desde el panel admin. No incorporar datos sin fuente y autorización correspondiente.",
+  "categorias": [
+    { "id": "origenes", "nombre": "Orígenes" },
+    { "id": "identidad", "nombre": "Identidad y nombre" },
+    { "id": "infraestructura", "nombre": "Infraestructura" },
+    { "id": "servicios-publicos", "nombre": "Servicios públicos" },
+    { "id": "instituciones", "nombre": "Instituciones" },
+    { "id": "cultura-comunidad", "nombre": "Cultura y comunidad" },
+    { "id": "historia-institucional", "nombre": "Historia institucional" },
+    { "id": "otros", "nombre": "Otros acontecimientos" }
+  ],
+  "acontecimientos": []
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#482563"/>
+  <image href="LogoSinFondo.png?v=2" x="105" y="56" width="302" height="400" preserveAspectRatio="none" filter="url(#white-logo)"/>
+  <defs>
+    <filter id="white-logo" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+  </defs>
+</svg>

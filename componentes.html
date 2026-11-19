@@ -79,13 +79,6 @@
 
   <div id="site-footer"></div>
   <script type="module" src="js/main.js"></script>
-  <script type="module">
-    import { toast, comingSoon, withBusy } from './js/core/ui.js';
-    document.getElementById('demo-toast').onclick = () => toast('Copiado al portapapeles');
-    document.getElementById('demo-modal').onclick = () => comingSoon('Turnos para licencia de conducir');
-    document.querySelectorAll('[data-soon]').forEach(b => b.onclick = () => comingSoon(b.dataset.soon));
-    document.getElementById('demo-busy').onclick = e => withBusy(e.currentTarget, () => new Promise(r => setTimeout(r, 1500)));
-    document.querySelectorAll('.chip').forEach(c => c.onclick = () => { document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === c)); });
-  </script>
+  <script type="module" src="js/pages/componentes.js"></script>
 </body>
 </html>

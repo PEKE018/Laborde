@@ -1,0 +1,51 @@
+.coming-soon {
+  display: grid;
+  min-height: min(72vh, 48rem);
+  place-items: center;
+  padding-block: clamp(2.5rem, 7vw, 5rem);
+}
+.coming-soon__content {
+  display: grid;
+  justify-items: center;
+  width: min(100%, 48rem);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border: 1px solid var(--c-line);
+  border-top: 4px solid var(--c-accent);
+  background: var(--c-surface);
+  text-align: center;
+}
+.coming-soon__image {
+  width: min(100%, 20rem);
+  max-height: 15rem;
+  object-fit: contain;
+  margin-bottom: var(--s-5);
+}
+.coming-soon__eyebrow {
+  margin-bottom: var(--s-2);
+  color: var(--c-primary);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.coming-soon h1 {
+  max-width: 16ch;
+  margin-bottom: var(--s-3);
+}
+.coming-soon__text {
+  max-width: 38rem;
+  margin-bottom: var(--s-5);
+  color: var(--c-muted);
+  font-size: var(--fs-lg);
+}
+.coming-soon__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s-2);
+}
+@media (max-width: 40rem) {
+  .coming-soon__content { padding: var(--s-5) var(--s-4); }
+  .coming-soon__links { width: 100%; }
+  .coming-soon__links .btn { flex: 1 1 100%; }
+}

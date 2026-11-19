@@ -1,9 +1,7 @@
 {
-  "_nota": "Titulares basados en laborde.gob.ar; los resúmenes son de ejemplo (--!> completar <--). imagen: ruta dentro de assets/img/noticias/ o null.",
+  "_nota": "Solo noticias municipales. Los resúmenes son de ejemplo (--!> completar <--). imagen: ruta dentro de assets/img/noticias/ o null.",
   "noticias": [
-    { "id": 1, "titulo": "La Intendente firmó un convenio con el Ministerio de Salud para equipar el Hospital Municipal", "fecha": "2025-09-01", "categoria": "Municipalidad", "resumen": "--!> Resumen de la noticia (2 líneas) <--", "imagen": null, "destacada": true },
-    { "id": 2, "titulo": "Celebramos el Día Nacional del Árbol", "fecha": "2025-08-29", "categoria": "Comunidad", "resumen": "--!> Resumen de la noticia <--", "imagen": null },
-    { "id": 3, "titulo": "Buenas noticias para el Centro Educativo Dardo Rocha", "fecha": "2025-08-22", "categoria": "Obras", "resumen": "--!> Resumen de la noticia <--", "imagen": null },
-    { "id": 4, "titulo": "Una experiencia transformadora con la Mgter. Elena Santa Cruz", "fecha": "2025-08-30", "categoria": "Cultura", "resumen": "--!> Resumen de la noticia <--", "imagen": null }
+    { "id": 1, "titulo": "La Intendente firmó un convenio con el Ministerio de Salud para equipar el Hospital Municipal", "fecha": "2025-09-01", "categoria": "Municipales", "resumen": "--!> Resumen de la noticia (2 líneas) <--", "imagen": null, "destacada": true },
+    { "id": 3, "titulo": "Buenas noticias para el Centro Educativo Dardo Rocha", "fecha": "2025-08-22", "categoria": "Municipales", "resumen": "--!> Resumen de la noticia <--", "imagen": null }
   ]
 }

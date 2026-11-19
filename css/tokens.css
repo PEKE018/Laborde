@@ -2,27 +2,79 @@
    TOKENS — única fuente de verdad de diseño.
    Para cambiar la identidad, tocá solo este archivo.
    ========================================================== */
+
+
+
 :root {
-  /* Color: violeta institucional + lavanda y acento cálido */
-  --c-primary: #6B3A91;
-  --c-primary-rgb: 107 58 145;
-  --c-primary-700: #482563;
-  --c-primary-100: #F0E7F7;
-  --c-accent: #AC55FA;
-  --c-accent-hover: #BD75FB;
-  --c-accent-rgb: 172 85 250;
-  --c-accent-100: #F4E9FF;
-  --c-accent-text: #542579;
-  --c-earth: #75456F;
-  --c-bg: #F8F6F9;
+  color-scheme: light;
+
+  /* Identidad: Purple Ocean */
+  --c-primary: #594080;
+  --c-primary-rgb: 89 64 128;
+  --c-primary-700: #382852;
+  --c-primary-100: #EEE9F6;
+  --c-on-primary: #FFFFFF;
+  --c-primary-surface-strong: #382852;
+  --c-rail-bg: #382852;
+
+  /* Acento violeta */
+  --c-accent: #9271C5;
+  --c-accent-hover: #A487D2;
+  --c-accent-rgb: 146 113 197;
+  --c-accent-100: #F1EBFA;
+  --c-accent-text: #594080;
+  --c-on-accent: #FFFFFF;
+
+  /* Overlay */
+  --c-hero-overlay-rgb: 32 24 47;
+
+  /* Colores complementarios */
+  --c-earth: #668BA6;
+  --c-bg: #F7F8FC;
   --c-surface: #FFFFFF;
-  --c-ink: #241D29;
-  --c-muted: #625969;
-  --c-line: #E5DDE9;
-  --c-ok: #1E7A4A;  --c-ok-bg: #DFF2E6;
-  --c-warn: #785000; --c-warn-bg: #FBF0D3;
-  --c-danger: #B3261E; --c-danger-bg: #FBE4E2;
-  --c-info: #1D5F8A; --c-info-bg: #E0EEF7;
+  --c-surface-warm: #F2F0F8;
+  --c-surface-community: #EAF3F6;
+
+  /* Salud / naturaleza */
+  --c-health: #397D78;
+  --c-health-soft: #E5F2EF;
+
+  /* Tipografía */
+  --c-ink: #20182F;
+  --c-muted: #686477;
+  --c-line: #E2E1EC;
+
+  /* Estados */
+  --c-ok: #287A52;
+  --c-ok-bg: #E1F2E8;
+
+  --c-warn: #785000;
+  --c-warn-bg: #FBF0D3;
+
+  --c-danger: #B3261E;
+  --c-danger-bg: #FBE4E2;
+  --c-danger-action-fg: #FFFFFF;
+  --c-danger-action-hover-bg: #8F1D17;
+  --c-danger-action-hover-fg: #FFFFFF;
+
+  --c-info: #286D91;
+  --c-info-bg: #E3F0F7;
+
+  /* Inputs */
+  --c-input-border: #A3A9BC;
+
+  /* Skeleton */
+  --c-skeleton-start: #E8EAF2;
+  --c-skeleton-mid: #F3F4F9;
+
+  /* Toasts */
+  --c-toast-bg: #20182F;
+  --c-toast-fg: #FFFFFF;
+  --c-toast-ok-bg: #287A52;
+  --c-toast-danger-bg: #8F1D17;
+
+  /* Backdrop */
+  --c-backdrop: 32 24 47;
 
   /* Tipografía */
   --f-display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
@@ -51,6 +103,121 @@
   --t-fast: 140ms; --t-med: 260ms;
 }
 
-/* Control de tamaño de texto (accesibilidad) */
-html[data-text="lg"]  { font-size: 112.5%; }
-html[data-text="xl"]  { font-size: 125%; }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Identidad: Purple Ocean */
+  --c-primary: #C0A1EA;
+  --c-primary-rgb: 192 161 234;
+  --c-primary-700: #D4BDF2;
+  --c-primary-100: #382C4B;
+  --c-on-primary: #21182F;
+  --c-primary-surface-strong: #49345F;
+  --c-rail-bg: #191522;
+
+  /* Acento violeta */
+  --c-accent: #B99AE8;
+  --c-accent-hover: #CEB5F1;
+  --c-accent-rgb: 185 154 232;
+  --c-accent-100: #352A48;
+  --c-accent-text: #D9C5F5;
+  --c-on-accent: #21182F;
+
+  /* Overlay */
+  --c-hero-overlay-rgb: 20 17 32;
+
+  /* Colores complementarios */
+  --c-earth: #8EAFC9;
+  --c-bg: #171622;
+  --c-surface: #22202F;
+  --c-surface-warm: #292536;
+  --c-surface-community: #202B35;
+
+  /* Salud / naturaleza */
+  --c-health: #8BC7B9;
+  --c-health-soft: #243B39;
+
+  /* Tipografía */
+  --c-ink: #F1EDF8;
+  --c-muted: #B9B2C8;
+  --c-line: #403A50;
+
+  /* Estados */
+  --c-ok: #80D2A3;
+  --c-ok-bg: #20372B;
+
+  --c-warn: #F0CC76;
+  --c-warn-bg: #3B3020;
+
+  --c-danger: #FFAAA4;
+  --c-danger-bg: #422725;
+  --c-danger-action-fg: #241E29;
+  --c-danger-action-hover-bg: #F4C1BD;
+  --c-danger-action-hover-fg: #241E29;
+
+  --c-info: #83C5E3;
+  --c-info-bg: #203744;
+
+  /* Inputs */
+  --c-input-border: #77738E;
+
+  /* Skeleton */
+  --c-skeleton-start: #2C293B;
+  --c-skeleton-mid: #383447;
+
+  /* Toasts */
+  --c-toast-bg: #302B40;
+  --c-toast-fg: #F1EDF8;
+  --c-toast-ok-bg: #25553A;
+  --c-toast-danger-bg: #6B2925;
+
+  /* Backdrop */
+  --c-backdrop: 8 7 16;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    color-scheme: dark;
+    --c-primary: #c49aeb;
+    --c-primary-rgb: 196 154 235;
+    --c-primary-700: #d5b7ed;
+    --c-primary-100: #392b45;
+    --c-on-primary: #241e29;
+    --c-primary-surface-strong: #392744;
+    --c-rail-bg: #211728;
+    --c-accent: #c47cff;
+    --c-accent-hover: #d39cff;
+    --c-accent-rgb: 196 124 255;
+    --c-accent-100: #382743;
+    --c-accent-text: #e2c5fa;
+    --c-on-accent: #241e29;
+    --c-hero-overlay-rgb: 23 19 27;
+    --c-earth: #c58ab8;
+    --c-bg: #17131b;
+    --c-surface: #241e29;
+    --c-surface-warm: #29232D;
+    --c-surface-community: #202B29;
+    --c-health: #92D1BE;
+    --c-health-soft: #243A34;
+    --c-ink: #f4eef8;
+    --c-muted: #c2b6ca;
+    --c-line: #493d50;
+    --c-ok: #80d2a3; --c-ok-bg: #20372b;
+    --c-warn: #f0cc76; --c-warn-bg: #3b3020;
+    --c-danger: #ffaaa4; --c-danger-bg: #422725;
+    --c-danger-action-fg: #241e29;
+    --c-danger-action-hover-bg: #f4c1bd;
+    --c-danger-action-hover-fg: #241e29;
+    --c-info: #92c9ed; --c-info-bg: #20323d;
+    --c-input-border: #81738a;
+    --c-skeleton-start: #302936;
+    --c-skeleton-mid: #3a3240;
+    --c-toast-bg: #3a3240;
+    --c-toast-fg: #f4eef8;
+    --c-toast-ok-bg: #25553a;
+    --c-toast-danger-bg: #6b2925;
+    --c-backdrop: 0 0 0;
+  }
+}

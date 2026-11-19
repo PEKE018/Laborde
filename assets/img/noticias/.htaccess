@@ -1,0 +1,11 @@
+Options -Indexes
+
+<IfModule mod_mime.c>
+    AddType image/avif .avif
+</IfModule>
+
+<IfModule mod_authz_core.c>
+    <FilesMatch "(?i)\.(php[0-9]?|phtml|phar|cgi|pl|py|sh)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>

@@ -1,9 +1,4 @@
 {
-  "_nota": "Para eventos reales usá \"fecha\": \"2026-10-03\". Los de ejemplo usan \"offset\" (0 = hoy, 1 = mañana) para que la home siempre tenga contenido.",
-  "eventos": [
-    { "id": 1, "titulo": "Taller de pintura", "offset": 0, "hora": "17:00", "categoria": "Cultura", "lugar": "--!> Lugar <--", "organiza": "--!> Institución <--", "imagen": null },
-    { "id": 2, "titulo": "Entrenamiento infantil", "offset": 0, "hora": "18:30", "categoria": "Deportes", "lugar": "Club Atlético Laborde", "organiza": "--!> Institución <--", "imagen": null },
-    { "id": 3, "titulo": "Reunión vecinal", "offset": 0, "hora": "20:00", "categoria": "Comunidad", "lugar": "--!> Lugar <--", "organiza": "Municipalidad de Laborde", "imagen": null },
-    { "id": 4, "titulo": "Ensayo de la Murga Municipal “La sonrisa”", "offset": 1, "hora": "19:00", "categoria": "Cultura", "lugar": "--!> Lugar <--", "organiza": "Municipalidad de Laborde", "imagen": null }
-  ]
+  "_nota": "Las actividades reales con fecha y horario se administran desde Agenda en el panel municipal.",
+  "eventos": []
 }

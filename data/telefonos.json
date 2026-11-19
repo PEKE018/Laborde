@@ -1,0 +1,199 @@
+{
+  "categorias": [
+    {
+      "id": "municipalidad",
+      "titulo": "Municipalidad",
+      "descripcion": "Atención en los dos edificios municipales.",
+      "contactos": [
+        {
+          "nombre": "Edificio municipal Las Heras",
+          "direccion": "Las Heras 473",
+          "telefonos": [{ "mostrar": "(3537) 460130", "tel": "+543537460130" }],
+          "horario": "Lunes a viernes, de 7:00 a 13:30",
+          "email": "info@laborde.gob.ar"
+        },
+        {
+          "nombre": "Edificio municipal Avellaneda",
+          "direccion": "Avellaneda 454",
+          "telefonos": [{ "mostrar": "(3537) 460102", "tel": "+543537460102" }],
+          "horario": "Lunes a viernes, de 7:00 a 13:30",
+          "email": "info@laborde.gob.ar"
+        }
+      ]
+    },
+    {
+      "id": "urgencias",
+      "titulo": "Urgencias",
+      "descripcion": "Números directos para situaciones urgentes.",
+      "contactos": [
+        { "nombre": "Bomberos", "telefonos": [{ "mostrar": "101", "tel": "101" }] },
+        { "nombre": "Policía", "telefonos": [{ "mostrar": "101", "tel": "101" }] },
+        { "nombre": "Hospital", "telefonos": [{ "mostrar": "107", "tel": "107" }] }
+      ]
+    },
+    {
+      "id": "servicios",
+      "titulo": "Servicios",
+      "descripcion": "Instituciones y prestadores de Laborde.",
+      "contactos": [
+        { "nombre": "Cooperativa S. P. L.", "telefonos": [{ "mostrar": "460282", "tel": "+543537460282" }] },
+        { "nombre": "Ecogas", "telefonos": [{ "mostrar": "460643", "tel": "+543537460643" }] },
+        { "nombre": "EPEC", "telefonos": [{ "mostrar": "460223", "tel": "+543537460223" }] },
+        { "nombre": "Correo Argentino", "telefonos": [{ "mostrar": "460193", "tel": "+543537460193" }] },
+        { "nombre": "Parroquia", "telefonos": [{ "mostrar": "460122", "tel": "+543537460122" }] }
+      ]
+    },
+    {
+      "id": "areas",
+      "titulo": "Áreas e instituciones",
+      "descripcion": "Direcciones, horarios y contactos publicados para cada oficina.",
+      "contactos": [
+        {
+          "nombre": "Registro Civil",
+          "direccion": "Avellaneda 454 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460669", "tel": "+543537460669" }],
+          "horario": "Lunes a viernes, de 7:00 a 13:30"
+        },
+        {
+          "nombre": "Oficina de Empleo",
+          "direccion": "Avellaneda 454 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460102", "tel": "+543537460102" }],
+          "horario": "Lunes a viernes, de 8:00 a 12:00",
+          "email": "empleo@laborde.gob.ar"
+        },
+        {
+          "nombre": "Sala de Situación Local",
+          "direccion": "Avellaneda 454 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460102", "tel": "+543537460102" }],
+          "horario": "Lunes a viernes, de 8:00 a 12:30"
+        },
+        {
+          "nombre": "Área de la Mujer",
+          "direccion": "Dr. Castiñeiras s/n — Hospital Municipal",
+          "telefonos": [{ "mostrar": "03537 461010", "tel": "+543537461010" }],
+          "horario": "Lunes a viernes, de 8:00 a 12:00"
+        },
+        {
+          "nombre": "Servicio de Agua y Saneamiento",
+          "direccion": "Castro Barros 473",
+          "telefonos": [{ "mostrar": "3537 686687 (guardia)", "tel": "+543537686687" }]
+        },
+        {
+          "nombre": "Área de Desarrollo Social",
+          "direccion": "Dr. Castiñeiras s/n — Hospital Municipal",
+          "telefonos": [{ "mostrar": "03537 461010", "tel": "+543537461010" }],
+          "horario": "Lunes a viernes, de 8:00 a 12:00"
+        },
+        {
+          "nombre": "Área de Desarrollo Urbano y Proyectos",
+          "direccion": "Las Heras 473 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460130", "tel": "+543537460130" }],
+          "horario": "Lunes a viernes, de 7:00 a 13:00",
+          "email": "obraspublicaslaborde@gmail.com"
+        },
+        {
+          "nombre": "Área de Coordinación Interinstitucional",
+          "direccion": "Avellaneda 454 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460102", "tel": "+543537460102" }],
+          "horario": "Lunes a viernes, de 8:00 a 12:00"
+        },
+        {
+          "nombre": "Área de Comercio e Industria",
+          "direccion": "Las Heras 473 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460130", "tel": "+543537460130" }],
+          "horario": "Lunes a viernes, de 7:00 a 13:00"
+        },
+        {
+          "nombre": "Área de Catastro",
+          "direccion": "Las Heras 473 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460130", "tel": "+543537460130" }],
+          "horario": "Lunes a viernes, de 7:00 a 13:00"
+        },
+        {
+          "nombre": "Área de Bromatología y Medio Ambiente",
+          "direccion": "Las Heras 473 — Edificio Municipal",
+          "telefonos": [
+            { "mostrar": "03537 460102", "tel": "+543537460102" },
+            { "mostrar": "03537 15551339", "tel": "0353715551339" }
+          ],
+          "horario": "Lunes a viernes, de 8:00 a 12:30",
+          "email": "medioambromatologia@gmail.com"
+        },
+        {
+          "nombre": "Área Industrial, Comercial y de Servicios Laborde",
+          "direccion": "Las Heras 473 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460130", "tel": "+543537460130" }],
+          "horario": "Lunes a viernes, de 8:30 a 13:00",
+          "email": "obraspublicaslaborde@gmail.com"
+        },
+        {
+          "nombre": "Juzgado de Paz",
+          "direccion": "Avellaneda 454 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460102", "tel": "+543537460102" }],
+          "horario": "Lunes a viernes, de 7:30 a 12:00"
+        },
+        {
+          "nombre": "Área de Automotores",
+          "direccion": "Las Heras 473 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460130", "tel": "+543537460130" }],
+          "horario": "Lunes a viernes, de 7:00 a 13:00"
+        },
+        {
+          "nombre": "Equipo de Orientación Escolar",
+          "direccion": "Dr. Castiñeiras s/n — Hospital Municipal, Área de Desarrollo Social",
+          "telefonos": [{ "mostrar": "03537 460110", "tel": "+543537460110" }],
+          "horario": "Lunes a viernes, de 8:00 a 12:00"
+        },
+        {
+          "nombre": "Equipo Técnico Municipalidad de Laborde",
+          "direccion": "Dr. Castiñeiras s/n — Área de Acción Social, Hospital de Laborde",
+          "telefonos": [{ "mostrar": "03537 461010", "tel": "+543537461010" }],
+          "horario": "Lunes a viernes, de 8:00 a 12:00"
+        },
+        {
+          "nombre": "Hospital Municipal de Laborde",
+          "direccion": "Dr. Castiñeiras s/n",
+          "telefonos": [{ "mostrar": "03537 460110", "tel": "+543537460110" }],
+          "horario": "Guardias médicas las 24 horas"
+        },
+        {
+          "nombre": "Policía de la Provincia de Córdoba",
+          "direccion": "Castro Barros 227",
+          "telefonos": [{ "mostrar": "03537 461401", "tel": "+543537461401" }]
+        },
+        {
+          "nombre": "Terminal de Ómnibus",
+          "direccion": "Bv. José María Paz y Lavalle",
+          "telefonos": [{ "mostrar": "03537 461313", "tel": "+543537461313" }]
+        },
+        {
+          "nombre": "Dispensario Municipal",
+          "direccion": "Sarmiento y Esquiú",
+          "telefonos": [{ "mostrar": "03537 15686641", "tel": "0353715686641" }],
+          "horario": "De 8:00 a 12:00"
+        },
+        {
+          "nombre": "Centro Hogar Solidario",
+          "direccion": "Dr. Senestrari 355",
+          "telefonos": [{ "mostrar": "3537 461002", "tel": "+543537461002" }]
+        },
+        {
+          "nombre": "Defensa Civil",
+          "direccion": "Avellaneda 454 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460102", "tel": "+543537460102" }]
+        },
+        {
+          "nombre": "Área de Tránsito",
+          "direccion": "Las Heras 473 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460130", "tel": "+543537460130" }]
+        },
+        {
+          "nombre": "De Frente al Problema",
+          "direccion": "Avellaneda 454 — Edificio Municipal",
+          "telefonos": [{ "mostrar": "03537 460102", "tel": "+543537460102" }],
+          "horario": "Lunes a viernes, de 7:30 a 12:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "_nota": "Los textos --!> así <-- son para que cargues el dato real. Este archivo lo editará el panel admin (farmacia de turno y avisos).",
+  "_nota": "La farmacia y los avisos reales se administran desde Hoy en el panel municipal.",
   "farmacia": {
     "nombre": "--!> Nombre de la farmacia de turno <--",
     "direccion": "--!> Dirección <--",
@@ -7,9 +7,7 @@
     "tel": "",
     "hasta": "--!> Horario del turno (ej: hasta las 8:00 de mañana) <--"
   },
-  "avisos": [
-    { "titulo": "Corte programado de agua", "detalle": "--!> Fecha, horario y barrios afectados <--", "nivel": "warn" },
-    { "titulo": "Modificación de horarios", "detalle": "--!> Área, motivo y nuevo horario <--", "nivel": "info" },
-    { "titulo": "Recolección de residuos", "detalle": "--!> Días y recorridos vigentes <--", "nivel": "info" }
-  ]
+  "farmacias": [],
+  "turnos_farmacia": [],
+  "avisos": []
 }

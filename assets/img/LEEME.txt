@@ -1,5 +1,0 @@
-Imágenes esperadas (opcionales; si no están, se ve un fondo de color):
-  hero.jpg.jpeg -> portada (horizontal, mín. 1600x700, peso < 300 KB)
-  malambo.jpg   -> sección "Laborde también se vive" (horizontal, mín. 1600x700)
-  noticias/     -> fotos de novedades (16:9, mín. 1200x675); se indican en data/noticias.json
-Consejo: exportar en .webp o .jpg optimizado.

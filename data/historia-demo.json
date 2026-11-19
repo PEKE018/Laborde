@@ -1,0 +1,59 @@
+{
+  "_nota": "Contenido exclusivamente ficticio para mostrar la composición de la página. No representa hechos ocurridos en Laborde. Reemplazar o eliminar cuando haya material de investigación.",
+  "acontecimientos": [
+    {
+      "id": "demo-relato-principal",
+      "titulo": "Un recuerdo para contar",
+      "fechaInicio": null,
+      "fechaFin": null,
+      "periodo": "Fecha por investigar",
+      "categoria": "identidad",
+      "tipo": "acontecimiento",
+      "descripcion": "Ejemplo de diseño. Este espacio podría narrar un recuerdo de la comunidad, con contexto, fuentes y referencias documentales. No describe un hecho histórico real.",
+      "imagen": null,
+      "textoAlternativo": "",
+      "fuentes": [
+        { "referencia": "Ejemplo de referencia documental", "tipo": "otra" }
+      ],
+      "relevancia": "principal",
+      "ordenCronologico": null,
+      "verificacion": "demostracion"
+    },
+    {
+      "id": "demo-fotografia",
+      "titulo": "Una fotografía con historia",
+      "fechaInicio": null,
+      "fechaFin": null,
+      "periodo": "Período sin determinar",
+      "categoria": "cultura-comunidad",
+      "tipo": "capsula",
+      "descripcion": "Ejemplo de cápsula histórica. Una fotografía podrá acompañarse de su fecha aproximada, autoría, procedencia y autorización de publicación.",
+      "imagen": null,
+      "textoAlternativo": "",
+      "fuentes": [
+        { "referencia": "Ejemplo de referencia fotográfica", "tipo": "fotografia" }
+      ],
+      "relevancia": "secundario",
+      "ordenCronologico": null,
+      "verificacion": "demostracion"
+    },
+    {
+      "id": "demo-institucion",
+      "titulo": "La memoria de una institución",
+      "fechaInicio": null,
+      "fechaFin": null,
+      "periodo": "Período sin determinar",
+      "categoria": "instituciones",
+      "tipo": "acontecimiento",
+      "descripcion": "Ejemplo de diseño. Aquí podría organizarse información histórica de una institución con documentos y testimonios contrastados. No representa una institución ni un acontecimiento concreto.",
+      "imagen": null,
+      "textoAlternativo": "",
+      "fuentes": [
+        { "referencia": "Ejemplo de testimonio documentado", "tipo": "testimonio" }
+      ],
+      "relevancia": "secundario",
+      "ordenCronologico": null,
+      "verificacion": "demostracion"
+    }
+  ]
+}

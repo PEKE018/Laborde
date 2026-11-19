@@ -1,0 +1,64 @@
+{
+  "areas": [
+    { "id": "comercio-industria", "nombre": "Comercio e Industria", "contacto": "Área de Comercio e Industria" },
+    { "id": "catastro", "nombre": "Catastro", "contacto": "Área de Catastro" },
+    { "id": "transito", "nombre": "Tránsito", "contacto": "Área de Tránsito", "tramites": ["licencias"] },
+    { "id": "automotores", "nombre": "Automotores", "contacto": "Área de Automotores", "tramites": ["licencias"] },
+    { "id": "bromatologia", "nombre": "Bromatología y Medio Ambiente", "contacto": "Área de Bromatología y Medio Ambiente" },
+    { "id": "coordinacion", "nombre": "Coordinación Interinstitucional", "contacto": "Área de Coordinación Interinstitucional" },
+    { "id": "desarrollo-social", "nombre": "Desarrollo Social", "contacto": "Área de Desarrollo Social" },
+    { "id": "orientacion-escolar", "nombre": "Equipo de Orientación Escolar", "contacto": "Equipo de Orientación Escolar" },
+    { "id": "mujer", "nombre": "Área de la Mujer", "contacto": "Área de la Mujer" },
+    { "id": "equipo-tecnico", "nombre": "Equipo Técnico", "contacto": "Equipo Técnico Municipalidad de Laborde" },
+    { "id": "municipio-saludable", "nombre": "Municipio Saludable", "contacto": null },
+    { "id": "industrial", "nombre": "Área Industrial", "contacto": "Área Industrial, Comercial y de Servicios Laborde" },
+    { "id": "defensa-civil", "nombre": "Defensa Civil", "contacto": "Defensa Civil" },
+    { "id": "empleo", "nombre": "Oficina de Empleo", "contacto": "Oficina de Empleo", "tramites": ["empleo"] },
+    { "id": "registro-civil", "nombre": "Registro Civil", "contacto": "Registro Civil", "tramites": ["registro-civil"] },
+    { "id": "juzgado-paz", "nombre": "Juzgado de Paz", "contacto": "Juzgado de Paz", "tramites": ["juzgado-paz"] }
+  ],
+  "tramites": [
+    {
+      "id": "terminal-omnibus",
+      "nombre": "Terminal de ómnibus",
+      "descripcion": "Consultá horarios de salida, regresos y empresas que prestan servicio desde y hacia Laborde.",
+      "href": "terminal.html"
+    },
+    {
+      "id": "cedulones",
+      "nombre": "Consulta de deuda e impresión de cedulones",
+      "descripcion": "Consulta de deuda actualizada de tasas, servicios, contribuciones o impuestos e impresión del comprobante.",
+      "contactoSedes": true
+    },
+    {
+      "id": "adhesion-fiscal",
+      "nombre": "Adhesión fiscal electrónica",
+      "descripcion": "Adhesión de cuentas municipales a la boleta digital y recepción de comunicaciones por correo electrónico.",
+      "contactoSedes": true
+    },
+    {
+      "id": "empleo",
+      "nombre": "Orientación de la Oficina de Empleo",
+      "descripcion": "La oficina funciona como nexo entre la oferta y la demanda laboral local y brinda orientación socio-laboral.",
+      "areaIds": ["empleo"]
+    },
+    {
+      "id": "licencias",
+      "nombre": "Licencias de conducir",
+      "descripcion": "Información sobre licencias, evaluaciones y gestiones de vehículos que publica el municipio.",
+      "areaIds": ["transito", "automotores"]
+    },
+    {
+      "id": "registro-civil",
+      "nombre": "Registro Civil",
+      "descripcion": "Información sobre DNI, pasaportes, actas, nacimientos, defunciones, matrimonios y cambios de domicilio.",
+      "areaIds": ["registro-civil"]
+    },
+    {
+      "id": "juzgado-paz",
+      "nombre": "Juzgado de Paz",
+      "descripcion": "El Juzgado informa sobre actuaciones civiles, comerciales y laborales, faltas, certificados y firmas. La información municipal indica que sus trámites son gratuitos.",
+      "areaIds": ["juzgado-paz"]
+    }
+  ]
+}

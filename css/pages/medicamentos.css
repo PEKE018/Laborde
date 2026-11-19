@@ -1,0 +1,10 @@
+.medicamentos { max-width: 76rem; }
+.medicamentos__warning { margin-bottom: var(--s-5); }
+.medicamentos__warning p { margin: 0; }
+.medicamentos__updated { margin: 0 0 var(--s-3); color: var(--c-muted); font-size: var(--fs-sm); }
+.medicamentos__section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-4); }
+.medicamentos__section-head h2 { margin: 0; }
+.medicamentos__section-head p { margin: var(--s-2) 0 0; color: var(--c-muted); }
+.medicamento-card { gap: var(--s-2); }
+.medicamento-card h3, .medicamento-card p { margin: 0; }
+.medicamento-card__presentation { color: var(--c-muted); }
