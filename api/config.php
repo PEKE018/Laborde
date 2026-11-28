@@ -37,6 +37,9 @@ define('SITE_URL', env('SITE_URL', 'https://v3.laborde.gob.ar'));
 define('PUSH_SUBJECT', env('PUSH_SUBJECT', 'mailto:municipio@laborde.gob.ar'));
 define('PUSH_PUBLIC_KEY', env('PUSH_PUBLIC_KEY', ''));
 define('PUSH_PRIVATE_KEY', env('PUSH_PRIVATE_KEY', ''));
+// Formulario "Enviar CV" (Oficina de Empleo): ver api/enviar-cv.php.
+define('CV_DESTINATION_EMAIL', (string) env('CV_DESTINATION_EMAIL', ''));
+define('CV_FROM_EMAIL', (string) env('CV_FROM_EMAIL', 'no-responder@' . (parse_url(SITE_URL, PHP_URL_HOST) ?: 'localhost')));
 
 if (!function_exists('http_response_json')) {
     function http_response_json(int $status, array $payload): never

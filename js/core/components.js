@@ -5,12 +5,16 @@ const ico = {
   close: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>'
 };
 
-const navigationItems = site => site.nav
-  .filter(item => item.id !== 'donaciones')
-  .map(item => item.id === 'tramites' ? { ...item, id: 'hospital', label: 'Hospital y áreas de salud', href: 'hospital.html' } : item);
+const navigationItems = site => {
+  const items = site.nav
+    .filter(item => item.id !== 'donaciones')
+    .map(item => item.id === 'tramites' ? { ...item, id: 'hospital', label: 'Hospital y áreas de salud', href: 'hospital.html' } : item);
+  if (!items.some(item => item.href === 'tramites.html')) items.push({ id: 'tramites', label: 'Trámites', href: 'tramites.html' });
+  return items;
+};
 
 export function renderHeader(site, root, page) {
-  const link = n => `<a href="${new URL(n.href, root).href}"${n.id === page ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`;
+  const link = n => `<a href="${new URL(n.href, root).href}"${n.id === 'tramites' ? ' class="nav__cta"' : ''}${n.id === page ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`;
   const siteNav = navigationItems(site);
   const primaryNav = siteNav;
   $('#site-header').outerHTML = `

@@ -1,0 +1,545 @@
+{
+  "tramites": [
+    {
+      "id": "cedulones",
+      "nombre": "Consulta e impresión de cedulones y deuda",
+      "descripcion": "Consultá tu deuda actualizada de tasas, servicios, contribuciones o impuestos e imprimí el comprobante para pagar.",
+      "etiqueta": "En línea",
+      "externo": true,
+      "href": "https://municipalidad.com/labo/deuda"
+    },
+    {
+      "id": "adhesion-fiscal",
+      "nombre": "Adhesión fiscal electrónica",
+      "descripcion": "Indicá un e-mail para recibir las comunicaciones del municipio. Incluye el servicio de Boleta Digital.",
+      "etiqueta": "En línea",
+      "contactoSedes": true,
+      "detalle": {
+        "bloques": [
+          {
+            "t": "boton",
+            "texto": "Ir a Adhesión a Boleta Digital",
+            "href": "https://municipalidad.com/labo/direccionfiscal/ingreso"
+          },
+          {
+            "t": "subtitulo",
+            "texto": "Boleta Digital"
+          },
+          {
+            "t": "p",
+            "texto": "Es uno de los servicios incluidos en Dirección Fiscal Electrónica, por lo que es necesaria la registración de una dirección de correo electrónico. A través de esta opción el contribuyente adhiere sus cuentas al servicio de «Boleta Digital», que consiste en el envío mediante correo electrónico de las boletas correspondientes a las cuentas asociadas, y la suspensión del envío de las boletas impresas por parte del Municipio/Comuna."
+          },
+          {
+            "t": "p",
+            "texto": "Se podrán adherir los Impuestos, Tasas y Servicios que sean habilitados por el Municipio/Comuna. Esta adhesión le permitirá recibir las boletas en tiempo y forma, evitando demoras en la entrega por parte del Correo/Municipio/Comuna, accediendo a los beneficios que el mismo determine para los contribuyentes adheridos a «Boleta Digital»."
+          },
+          {
+            "t": "p",
+            "texto": "El contribuyente podrá acceder e imprimir su boleta ingresando al link que recibirá en su correo electrónico, para posteriormente realizar el pago en las entidades habilitadas."
+          },
+          {
+            "t": "p",
+            "texto": "Una vez realizada la solicitud de adhesión, deberá confirmarla, accediendo al Link que recibirá en el mail de confirmación, que le será enviado al finalizar la registración. Para realizar la confirmación dispondrá de 72 hs. tras haber iniciado el proceso de registración. Una vez superado este plazo la solicitud de adhesión caducará, debiendo realizar una nueva."
+          },
+          {
+            "t": "p",
+            "texto": "Le recomendamos revisar periódicamente la casilla de correo registrada a los fines de acceder a la boleta y también la carpeta de correo no deseado/spam en el caso de que el mail no se encuentre en la bandeja de entrada de su correo electrónico."
+          },
+          {
+            "t": "p",
+            "texto": "Por último recuerde que abonando su boleta en término mantiene los beneficios que el Municipio/Comuna determine, y que la no recepción de las boletas en su correo electrónico no lo exime del pago de las obligaciones correspondientes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "empleo",
+      "nombre": "Oficina de Empleo",
+      "descripcion": "Nexo entre la oferta y la demanda laboral de Laborde: bolsa de trabajo, asesoramiento y programas de empleo.",
+      "etiqueta": "Información y CV",
+      "areaIds": [
+        "empleo"
+      ],
+      "detalle": {
+        "abrirSecciones": true,
+        "bloques": [
+          {
+            "t": "p",
+            "texto": "Esta oficina pertenece a una amplia red de servicios del MTEySS de la Nación, permitiendo el nexo entre la oferta y la demanda laboral de la localidad, teniendo como eje la inclusión socio-laboral."
+          },
+          {
+            "t": "p",
+            "texto": "¿Querés que tu CV quede registrado en la bolsa de trabajo? Podés enviarlo desde acá y te avisamos si surge un trabajo que coincida con tu profesión."
+          },
+          {
+            "t": "cv"
+          }
+        ],
+        "secciones": [
+          {
+            "titulo": "Servicios que brinda a la comunidad",
+            "bloques": [
+              {
+                "t": "lista",
+                "items": [
+                  "Información sobre el mercado laboral.",
+                  "Asesoramiento, creación y recepción de Curriculum Vitae: podés enviarnos tu CV, así quedará registrado en nuestra base de datos y te avisamos si sabemos de algún trabajo que coincida con tu profesión.",
+                  "Entrevistas laborales.",
+                  "Gestión de diferentes programas nacionales y/o provinciales vigentes (PROEMPLEAR, PROG.R.ES.AR., PIL, EMPALME)."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "A quiénes se brindan los servicios",
+            "bloques": [
+              {
+                "t": "lista",
+                "items": [
+                  "Desocupados.",
+                  "Capacitación: personas que requieran incluirse en programas de capacitación o de empleo.",
+                  "Empleadores de cualquier rama de actividad o tamaño: grandes empresas, medianas empresas, pequeñas empresas y monotributistas."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Servicios gratuitos a empleadores",
+            "bloques": [
+              {
+                "t": "lista",
+                "items": [
+                  "Búsquedas de postulantes atendidos por la Oficina de Empleo y registrados en la Bolsa de Trabajo.",
+                  "Entrevistas de selección de acuerdo a los perfiles y requisitos buscados.",
+                  "Información sobre programas de capacitación disponibles en la localidad, programas nacionales, provinciales o municipales, de promoción del empleo e incentivos para incorporar personal (PROEMPLEAR)."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Para tener en cuenta",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "La Municipalidad no determina quién ingresa a las empresas que presentan su oferta laboral, sino que deriva los Currículum y el empresario o comerciante determina qué persona incorporará de acuerdo a los requisitos que solicita."
+              },
+              {
+                "t": "p",
+                "texto": "Se invita a toda la población que desee registrarse en la bolsa de trabajo y a los comerciantes y empresarios a acercarse a la Oficina de Empleo Municipal para acceder al servicio de búsqueda gratuito del perfil laboral que necesite."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "licencias",
+      "nombre": "Licencias de conducir",
+      "descripcion": "Requisitos para tramitar, renovar y obtener la licencia de conducir, curso de educación vial y exámenes.",
+      "etiqueta": "Requisitos",
+      "areaIds": [
+        "transito",
+        "automotores"
+      ],
+      "detalle": {
+        "abrirSecciones": true,
+        "bloques": [
+          {
+            "t": "aviso",
+            "titulo": "Trámite personal",
+            "texto": "El trámite es estrictamente personal e intransferible, no se aceptan intermediaciones y/o gestorías. Estas constituyen un delito y están penadas por la Ley."
+          },
+          {
+            "t": "p",
+            "texto": "Es de suma importancia presentar todas las licencias que posean al momento de realizar el trámite; por extravío o robo de la misma, presentar denuncia policial. Pasados tres meses de vencida la licencia deberán realizar nuevamente el examen teórico y práctico."
+          }
+        ],
+        "secciones": [
+          {
+            "titulo": "Licencia de conducir por primera vez",
+            "bloques": [
+              {
+                "t": "lista",
+                "items": [
+                  "DNI (original y fotocopia de ambos lados). En caso de DNI vencido o extravío del mismo: presentar certificado de DNI en trámite y fotocopia del mismo.",
+                  "Solo para menores de 16 y 17 años: declaración jurada realizada por el Juez de Paz donde los padres autorizan al menor a obtener la licencia de conducir, DNI original y fotocopia del padre o madre (firmante) que acompañe al menor en el trámite.",
+                  "Grupo sanguíneo (solo saberlo).",
+                  "Examen práctico: vehículo con ITV, cédula verde, seguro y patente.",
+                  "Nota: para las clases profesionales C, D y E se requiere un año de antigüedad en la clase B y ser mayor de 21 años."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Renovación / duplicado de licencia de conducir",
+            "bloques": [
+              {
+                "t": "lista",
+                "items": [
+                  "Licencias anteriores: es de suma importancia la presentación en el Centro Emisor de todas las licencias que posean, sin importar la fecha de vencimiento, para la carga en la base de datos del REPAT.",
+                  "DNI (original y fotocopia). En caso de DNI vencido o extravío del mismo: presentar certificado de DNI en trámite y fotocopia.",
+                  "Licencia de otros municipios: se requiere solicitar el certificado de legalidad otorgado por el Centro Emisor al que pertenece su licencia.",
+                  "Denuncia policial: en caso de no contar con la licencia, por extravío o robo de la misma.",
+                  "Solo para menores de 17 años: declaración jurada realizada por el Juez de Paz donde los padres autorizan al menor a obtener la licencia de conducir y DNI original con fotocopia del padre o madre que acompañe al menor en el trámite.",
+                  "Grupo sanguíneo (solo saberlo).",
+                  "Nota: pasados tres meses de vencida la licencia deberán realizar examen teórico y práctico."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "registro-civil",
+      "nombre": "Registro Civil",
+      "descripcion": "DNI, pasaportes, actas de nacimiento, defunciones, matrimonios y cambios de domicilio.",
+      "etiqueta": "Requisitos",
+      "areaIds": [
+        "registro-civil"
+      ],
+      "detalle": {
+        "bloques": [
+          {
+            "t": "p",
+            "texto": "Se ocupa de trámites como gestionar DNI, pasaportes, actas de nacimientos, defunciones, casamientos, cambios de domicilio, etc."
+          }
+        ],
+        "secciones": [
+          {
+            "titulo": "Actualización o nuevo DNI",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "El trámite se realiza para reemplazar el DNI que por diferentes motivos (deterioro, pérdida, robo u otros) deba ser repuesto."
+              },
+              {
+                "t": "subtitulo",
+                "texto": "¿Quién puede efectuarlo?"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "Si es menor de 14 años: el menor, acompañado por padre, madre o tutor con DNI vigente. Si se presenta el tutor deberá exhibir testimonio judicial de tutela original.",
+                  "Si es mayor de 14 años: el interesado."
+                ]
+              },
+              {
+                "t": "subtitulo",
+                "texto": "Requisitos"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "Si es menor de 14 años: partida de nacimiento actualizada y certificada.",
+                  "Si es mayor de 14 años: DNI vigente, si lo tuviera."
+                ]
+              },
+              {
+                "t": "subtitulo",
+                "texto": "¿Quién puede retirar el DNI?"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "Si es menor de 14 años: el menor, acompañado por padre, madre o tutor con la constancia.",
+                  "Si es mayor de 14 años: el interesado con la constancia.",
+                  "El interesado recibirá el DNI en el domicilio declarado."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Actualización de DNI a menor de 5 a 8 años",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "El trámite consiste en la actualización por primera vez del DNI de un menor. Vencido ese plazo se lo considera infractor por lo que deberá abonar la multa correspondiente."
+              },
+              {
+                "t": "p",
+                "texto": "Se debe tener en cuenta que para salir del país el joven deberá realizar la actualización aunque el plazo para la misma aún no esté vencido."
+              },
+              {
+                "t": "subtitulo",
+                "texto": "¿Quién puede efectuarlo?"
+              },
+              {
+                "t": "p",
+                "texto": "El menor, acompañado por padre, madre o tutor con DNI vigente. Si se presenta el tutor deberá exhibir testimonio judicial de tutela original."
+              },
+              {
+                "t": "subtitulo",
+                "texto": "Requisitos"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "DNI vigente, si lo tuviera.",
+                  "Partida de nacimiento actualizada y certificada."
+                ]
+              },
+              {
+                "t": "subtitulo",
+                "texto": "¿Quién puede retirar el DNI?"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "El menor, acompañado por padre, madre o tutor con constancia.",
+                  "El interesado recibirá el DNI en el domicilio declarado."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Cambio de domicilio en DNI",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "Este trámite no existe por sí solo. Siempre se combina con la creación de un nuevo ejemplar: se actualiza el domicilio y se emite un nuevo DNI."
+              }
+            ]
+          },
+          {
+            "titulo": "Rectificación de dato en DNI",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "Este trámite no existe por sí solo. Siempre se combina con la creación de un nuevo ejemplar: se rectifica el dato y se emite un nuevo DNI."
+              }
+            ]
+          },
+          {
+            "titulo": "Pasaporte",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "El trámite consiste en la obtención del Pasaporte Argentino emitido por el Ministerio del Interior a través del RNP, el cual es de carácter obligatorio para viajar al exterior (excepto países del MERCOSUR, a los cuales se puede viajar con el DNI)."
+              },
+              {
+                "t": "p",
+                "texto": "Si aún no realizó la actualización del nuevo DNI de menor o de mayor y correspondiera, deberá realizarla en el momento, resultando en un trámite combinado de DNI + pasaporte."
+              },
+              {
+                "t": "subtitulo",
+                "texto": "¿Quién puede efectuarlo?"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "Si es menor de 18 años: el menor con DNI vigente, acompañado por el padre, madre o tutor con DNI vigente.",
+                  "Si es mayor de 18 años: el interesado."
+                ]
+              },
+              {
+                "t": "subtitulo",
+                "texto": "Requisitos"
+              },
+              {
+                "t": "p",
+                "texto": "Si es menor de 18 años:"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "Partida de nacimiento actualizada y certificada.",
+                  "DNI vigente de ambos padres."
+                ]
+              },
+              {
+                "t": "p",
+                "texto": "Además, para menores de 18 años:"
+              },
+              {
+                "t": "lista",
+                "ordenada": true,
+                "items": [
+                  "Deberá constar el consentimiento expreso de quien ejerza la patria potestad, con la indicación de que su ejercicio no se encuentre limitado para prestarlo, debiendo en caso contrario suplir su falta con autorización judicial. El ejercicio de la patria potestad corresponde, en el caso de los hijos extramatrimoniales reconocidos por ambos padres, a ambos si convivieren, o en el caso contrario, a aquel que tenga la guarda otorgada.",
+                  "En los casos en que los padres del menor se encuentren casados, resulta suficiente la presencia de uno solo de ellos para que realice el trámite de pasaporte en representación del menor. En estos casos, será indispensable acreditar el matrimonio de los padres del menor, acompañando la partida de matrimonio certificada.",
+                  "Cuando uno de los padres tenga el ejercicio exclusivo de la patria potestad de su hijo, éste deberá acreditarla con la sentencia judicial que la otorgue, debidamente legalizada.",
+                  "Si uno de los padres hubiera fallecido, la opción deberá ser ejercida por el padre/madre sobreviviente, acreditando el fallecimiento del otro progenitor con la partida de defunción actualizada y certificada.",
+                  "Si el menor cuenta con un tutor designado, éste deberá presentar el testimonio de su designación, o copia legalizada del mismo, que contenga la autorización para la tramitación del pasaporte del menor."
+                ]
+              },
+              {
+                "t": "p",
+                "texto": "Si es mayor de 18 años:"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "DNI vigente."
+                ]
+              },
+              {
+                "t": "subtitulo",
+                "texto": "¿Quién puede retirar el pasaporte?"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "Si es menor de 14 años: el menor, acompañado por padre, madre o tutor con la constancia.",
+                  "Si es mayor de 14 años: el interesado con la constancia.",
+                  "El interesado recibirá el pasaporte en el domicilio declarado."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Pasaporte y DNI Express",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "El trámite consiste en un diferencial que permite obtener el pasaporte o DNI dentro de las 48 hs. hábiles posteriores a la toma del trámite."
+              }
+            ]
+          },
+          {
+            "titulo": "Inscripción de nacimiento",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "Consiste en la inscripción y obtención de la partida del recién nacido. El plazo para realizar dicha inscripción es de 40 días a partir del nacimiento."
+              },
+              {
+                "t": "aviso",
+                "titulo": "Importante",
+                "texto": "En todos los casos es necesario que el bebé esté presente."
+              },
+              {
+                "t": "subtitulo",
+                "texto": "Progenitores casados (puede realizar el trámite uno de los dos)"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "Libreta o acta de matrimonio (original y copia).",
+                  "DNI vigente de ambos (original y copias).",
+                  "Si son extranjeros, con DNI argentino para extranjeros, pasaporte o cédula de su país que no haya vencido (original y copias).",
+                  "El progenitor que concurre debe prestar juramento sobre el acuerdo al que arribaron ambos, de la imposición de apellidos que llevará el hijo/a."
+                ]
+              },
+              {
+                "t": "subtitulo",
+                "texto": "Progenitores no casados (deben presentarse ambos)"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "DNI vigente de ambos (original y copias).",
+                  "Si son extranjeros, con DNI argentino para extranjeros vigente, pasaporte o cédula de su país que no haya vencido (original y copias).",
+                  "Si alguno de los progenitores no posee documento, venir con 2 testigos mayores de 18 años con DNI vigente y en buen estado (original y copias).",
+                  "Se les solicitará acuerdo sobre la imposición de apellido que llevará el hijo/a. Si no llegaran a un acuerdo, se sortea."
+                ]
+              },
+              {
+                "t": "subtitulo",
+                "texto": "Madre sola"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "DNI vigente (original y copia).",
+                  "Si es extranjera, con DNI argentino para extranjeros vigente, pasaporte o cédula de su país que no haya vencido (original y copias).",
+                  "Si no posee documento, debe concurrir con dos testigos mayores de 18 años con DNI vigente y en buen estado."
+                ]
+              },
+              {
+                "t": "subtitulo",
+                "texto": "Costo"
+              },
+              {
+                "t": "p",
+                "texto": "El trámite es gratuito."
+              }
+            ]
+          },
+          {
+            "titulo": "Celebración de matrimonio",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "Documentación necesaria:"
+              },
+              {
+                "t": "lista",
+                "items": [
+                  "DNI vigente (original y copia) de los interesados, uno como mínimo con domicilio en la localidad donde decida casarse.",
+                  "Acta de nacimiento de ambos con una antigüedad no mayor a 6 meses.",
+                  "DNI vigente (copia) de dos testigos mayores de 18 años, uno debe tener el domicilio donde quieran celebrar el matrimonio."
+                ]
+              },
+              {
+                "t": "p",
+                "texto": "Con esa documentación los interesados, juntos, deben ir al Registro Civil 10 días antes de la fecha que decidan celebrar el matrimonio."
+              }
+            ]
+          },
+          {
+            "titulo": "Registro de defunciones",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "Consiste en la inscripción de defunciones. Desde el Registro Civil sólo pueden inscribirse las defunciones que ocurren dentro del territorio de Laborde, o transcribir actas de otras localidades cuya sepultura se haya realizado en esta localidad."
+              },
+              {
+                "t": "p",
+                "texto": "Requisitos: acercate a nuestras oficinas o llamá por teléfono para más información."
+              }
+            ]
+          },
+          {
+            "titulo": "Expedición de partidas de nacimiento, matrimonio y defunción",
+            "bloques": [
+              {
+                "t": "p",
+                "texto": "Para este trámite sólo es necesario conocer el año de defunción, matrimonio o nacimiento."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "juzgado-paz",
+      "nombre": "Juzgado de Paz",
+      "descripcion": "Asuntos civiles, comerciales y laborales, faltas, certificados de existencia, firmas y más. Los trámites son gratuitos.",
+      "etiqueta": "Información",
+      "areaIds": [
+        "juzgado-paz"
+      ],
+      "detalle": {
+        "bloques": [
+          {
+            "t": "aviso",
+            "titulo": "Trámites gratuitos",
+            "texto": "Los trámites ante el Juzgado de Paz SON GRATUITOS."
+          },
+          {
+            "t": "p",
+            "texto": "No es necesario el patrocinio letrado, pero si es su deseo hacerse representar por un abogado, puede hacerlo, con un mandato que puede ser escrito u oral y los honorarios serán soportados por la parte que los designó."
+          },
+          {
+            "t": "subtitulo",
+            "texto": "Se pueden realizar los siguientes trámites"
+          },
+          {
+            "t": "lista",
+            "items": [
+              "Dentro de la cuantía (30 jus), asuntos civiles y comerciales, y laborales.",
+              "En los juicios de desalojo, solamente en procura de la conciliación de las partes.",
+              "Juzga las faltas y contravenciones. Cuestiones contempladas en el Código Rural.",
+              "Rogatorias de los jueces de Paz de otra jurisdicción y las comisiones de los jueces.",
+              "Certificar existencia, domicilio, autenticidad de firma, impresión digital o firma a ruego, pobreza de personas y las exposiciones de los hechos que estas realicen en salvaguarda de sus actuales o futuros derechos hasta la cuantía (100 jus).",
+              "Embargos preventivos dentro de su jurisdicción territorial.",
+              "Inventario de bienes de difuntos sin parientes conocidos o con herederos ausentes o menores de edad que no tengan representante legal, y disponer la guarda de ellos, remitiendo de inmediato al juez competente.",
+              "Tienen como deber, además, comunicar al Asesor de Menores sobre los casos que lleguen a su conocimiento de abandono material o moral y orfandad de menores residentes en su jurisdicción, pudiendo prevenir en los casos urgentes.",
+              "Brindar asesoramiento legal y/o administrativo en cuestiones extrajudiciales que le consulten y que fueran de su conocimiento general, pudiendo derivar y/o requerir la información precisa."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

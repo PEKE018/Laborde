@@ -52,6 +52,11 @@ function renderArea(area, book, procedureNames) {
 function renderTramite(tramite, areasById, book) {
   const areaNames = (tramite.areaIds || []).map(id => areasById.get(id)?.nombre).filter(Boolean);
   const subtitle = areaNames.length ? `Área${areaNames.length > 1 ? 's' : ''}: ${areaNames.join(' · ')}` : 'Orientación en los edificios municipales';
+  if (tramite.externo) return `<a class="directory-card directory-card--link" href="${esc(tramite.href)}" target="_blank" rel="noopener noreferrer">
+    <span class="directory-card__top"><span class="directory-card__title">${esc(tramite.nombre)}</span><span class="directory-card__type directory-card__type--tramite">Trámite</span></span>
+    <span class="directory-card__summary">${esc(tramite.descripcion)}</span>
+    <span class="directory-card__open">Gestionar en el portal municipal<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
+  </a>`;
   if (tramite.href) return `<a class="directory-card directory-card--link" href="${esc(tramite.href)}">
     <span class="directory-card__top"><span class="directory-card__title">${esc(tramite.nombre)}</span><span class="directory-card__type directory-card__type--tramite">Servicio</span></span>
     <span class="directory-card__summary">${esc(tramite.descripcion)}</span>

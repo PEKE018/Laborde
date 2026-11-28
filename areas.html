@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <link rel="manifest" href="site.webmanifest?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/municipalidad-app-icon-192.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/municipalidad-apple-touch-180.png?v=4">
+  <meta name="theme-color" content="#482563">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Directorio de áreas municipales de Laborde: dónde están, cómo comunicarte y qué trámites orientan.">
+  <title>Áreas municipales — Municipalidad de Laborde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/modules/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/areas-tramites.css">
+</head>
+<body data-page="areas">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+  <main id="contenido" class="directory-page" tabindex="-1">
+    <div class="container">
+      <header class="directory-head">
+        <p class="directory-head__eyebrow">Atención municipal</p>
+        <h1>Áreas municipales</h1>
+        <p>Encontrá qué área puede orientarte, dónde está y cómo comunicarte.</p>
+        <div class="directory-controls">
+          <label class="sr-only" for="directory-search">Buscar un área</label>
+          <div class="directory-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg>
+            <input class="input" id="directory-search" type="search" placeholder="Buscar área o teléfono" autocomplete="off">
+          </div>
+        </div>
+        <p id="directory-count" class="directory-count" aria-live="polite"></p>
+        <div class="directory-head__links">
+          <a class="btn btn--ghost" href="tramites.html">¿Buscás un trámite? Ver trámites</a>
+        </div>
+      </header>
+      <div id="directory-results" class="directory-results" aria-busy="true">
+        <div class="skeleton" style="height:18rem"></div>
+      </div>
+      <p id="directory-empty" class="empty directory-empty" hidden>No encontramos resultados. Probá con otra búsqueda.</p>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/areas.js"></script>
+</body>
+</html>

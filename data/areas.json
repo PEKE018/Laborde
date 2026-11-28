@@ -1,0 +1,99 @@
+{
+  "areas": [
+    {
+      "id": "comercio-industria",
+      "nombre": "Comercio e Industria",
+      "contacto": "Área de Comercio e Industria"
+    },
+    {
+      "id": "catastro",
+      "nombre": "Catastro",
+      "contacto": "Área de Catastro"
+    },
+    {
+      "id": "transito",
+      "nombre": "Tránsito",
+      "contacto": "Área de Tránsito",
+      "tramites": [
+        "licencias"
+      ]
+    },
+    {
+      "id": "automotores",
+      "nombre": "Automotores",
+      "contacto": "Área de Automotores",
+      "tramites": [
+        "licencias"
+      ]
+    },
+    {
+      "id": "bromatologia",
+      "nombre": "Bromatología y Medio Ambiente",
+      "contacto": "Área de Bromatología y Medio Ambiente"
+    },
+    {
+      "id": "coordinacion",
+      "nombre": "Coordinación Interinstitucional",
+      "contacto": "Área de Coordinación Interinstitucional"
+    },
+    {
+      "id": "desarrollo-social",
+      "nombre": "Desarrollo Social",
+      "contacto": "Área de Desarrollo Social"
+    },
+    {
+      "id": "orientacion-escolar",
+      "nombre": "Equipo de Orientación Escolar",
+      "contacto": "Equipo de Orientación Escolar"
+    },
+    {
+      "id": "mujer",
+      "nombre": "Área de la Mujer",
+      "contacto": "Área de la Mujer"
+    },
+    {
+      "id": "equipo-tecnico",
+      "nombre": "Equipo Técnico",
+      "contacto": "Equipo Técnico Municipalidad de Laborde"
+    },
+    {
+      "id": "municipio-saludable",
+      "nombre": "Municipio Saludable",
+      "contacto": null
+    },
+    {
+      "id": "industrial",
+      "nombre": "Área Industrial",
+      "contacto": "Área Industrial, Comercial y de Servicios Laborde"
+    },
+    {
+      "id": "defensa-civil",
+      "nombre": "Defensa Civil",
+      "contacto": "Defensa Civil"
+    },
+    {
+      "id": "empleo",
+      "nombre": "Oficina de Empleo",
+      "contacto": "Oficina de Empleo",
+      "tramites": [
+        "empleo"
+      ]
+    },
+    {
+      "id": "registro-civil",
+      "nombre": "Registro Civil",
+      "contacto": "Registro Civil",
+      "tramites": [
+        "registro-civil"
+      ]
+    },
+    {
+      "id": "juzgado-paz",
+      "nombre": "Juzgado de Paz",
+      "contacto": "Juzgado de Paz",
+      "tramites": [
+        "juzgado-paz"
+      ]
+    }
+  ]
+}
