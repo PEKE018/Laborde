@@ -28,6 +28,13 @@ const ICONS = {
 };
 const dir = d => ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'][Math.round(d / 45) % 8];
 
+export const weatherLabel = code => desc(code)[1];
+export const weatherIcon = code => {
+  const [icon] = desc(code);
+  return `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[icon]}</svg>`;
+};
+export const windDirection = dir;
+
 // Datos de ejemplo si la API no responde
 const EJEMPLO = { temp: 23, code: 0, max: 27, min: 14, lluvia: 10, viento: 12, dir: 'NE', ejemplo: true };
 
@@ -55,6 +62,7 @@ const view = d => {
       <div><dt>Máx.</dt><dd>${d.max}°</dd></div><div><dt>Mín.</dt><dd>${d.min}°</dd></div>
       <div><dt>Lluvia</dt><dd>${d.lluvia}%</dd></div><div><dt>Viento</dt><dd>${d.viento} km/h ${esc(d.dir)}</dd></div>
     </dl>
+    <a class="clima__link" href="clima.html">Ver clima completo <span aria-hidden="true">→</span></a>
     ${d.ejemplo ? '<p class="badge badge--soon">Datos de ejemplo</p>' : ''}`;
 };
 

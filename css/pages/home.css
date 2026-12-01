@@ -60,6 +60,9 @@
 .clima__meta dt { color: #fff; font-size: var(--fs-sm); }
 .clima__meta dd { margin: 0; font-weight: 700; }
 .clima__now svg { width: 2.3rem; height: 2.3rem; color: var(--c-accent); fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.clima__link { display: inline-flex; align-items: center; gap: .35rem; min-height: var(--tap); align-self: flex-start; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+.clima__link:hover { color: #fff; }
+.clima :focus-visible { outline-color: #fff; }
 .clima .badge--soon { margin-top: var(--s-2); }
 .notification-modal { max-height: min(90dvh, 42rem); overflow-y: auto; }
 .notification-modal__eyebrow { margin: 0 0 var(--s-1); color: var(--c-primary); font-size: var(--fs-sm); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }

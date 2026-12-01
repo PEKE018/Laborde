@@ -73,6 +73,10 @@
       "href": "hoy.html"
     },
     {
+      "label": "Clima",
+      "href": "clima.html"
+    },
+    {
       "label": "Noticias",
       "href": "noticias.html"
     },
